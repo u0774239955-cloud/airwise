@@ -1,0 +1,351 @@
+﻿Country,City (country),Station name,datebegin 年,datebegin 月,Air Quality Level,Air Quality Level 计数,Air pollutant,CF Month,datebegin,Station area,Station name,Station type
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2024,2024年12月,19.3,31,NO2,12,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2024,2024年12月,22.3,31,NO2,12,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2024,2024年12月,21.9,31,NO2,12,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Sportpark Ookmeer (Osdorp),2024,2024年12月,17.5,31,NO2,12,*,Urban,Amsterdam-Sportpark Ookmeer (Osdorp),Background
+Netherlands,Amsterdam (NL),Amsterdam-Oude Schans,2024,2024年12月,21.4,31,NO2,12,*,Urban,Amsterdam-Oude Schans,Background
+Netherlands,Amsterdam (NL),Amsterdam-Nieuwendammerdijk,2024,2024年12月,18.0,31,NO2,12,*,Urban,Amsterdam-Nieuwendammerdijk,Background
+Netherlands,Amsterdam (NL),Amsterdam-Kantershof (Zuid Oost),2024,2024年12月,16.3,31,NO2,12,*,Urban,Amsterdam-Kantershof (Zuid Oost),Background
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2024,2024年12月,24.3,31,NO2,12,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Haarlemmerweg,2024,2024年12月,24.7,31,NO2,12,*,Urban,Amsterdam-Haarlemmerweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2024,2024年12月,27.4,31,NO2,12,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2024,2024年11月,20.9,30,NO2,11,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2024,2024年11月,27.6,30,NO2,11,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2024,2024年11月,25.4,30,NO2,11,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Sportpark Ookmeer (Osdorp),2024,2024年11月,20.1,30,NO2,11,*,Urban,Amsterdam-Sportpark Ookmeer (Osdorp),Background
+Netherlands,Amsterdam (NL),Amsterdam-Oude Schans,2024,2024年11月,23.9,30,NO2,11,*,Urban,Amsterdam-Oude Schans,Background
+Netherlands,Amsterdam (NL),Amsterdam-Nieuwendammerdijk,2024,2024年11月,18.8,30,NO2,11,*,Urban,Amsterdam-Nieuwendammerdijk,Background
+Netherlands,Amsterdam (NL),Amsterdam-Kantershof (Zuid Oost),2024,2024年11月,18.0,30,NO2,11,*,Urban,Amsterdam-Kantershof (Zuid Oost),Background
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2024,2024年11月,29.7,30,NO2,11,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Haarlemmerweg,2024,2024年11月,28.7,30,NO2,11,*,Urban,Amsterdam-Haarlemmerweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2024,2024年11月,35.4,30,NO2,11,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2024,2024年10月,17.7,31,NO2,10,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2024,2024年10月,27.9,31,NO2,10,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2024,2024年10月,24.3,31,NO2,10,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Sportpark Ookmeer (Osdorp),2024,2024年10月,18.3,31,NO2,10,*,Urban,Amsterdam-Sportpark Ookmeer (Osdorp),Background
+Netherlands,Amsterdam (NL),Amsterdam-Oude Schans,2024,2024年10月,21.1,31,NO2,10,*,Urban,Amsterdam-Oude Schans,Background
+Netherlands,Amsterdam (NL),Amsterdam-Nieuwendammerdijk,2024,2024年10月,18.0,31,NO2,10,*,Urban,Amsterdam-Nieuwendammerdijk,Background
+Netherlands,Amsterdam (NL),Amsterdam-Kantershof (Zuid Oost),2024,2024年10月,15.7,31,NO2,10,*,Urban,Amsterdam-Kantershof (Zuid Oost),Background
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2024,2024年10月,30.6,31,NO2,10,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Haarlemmerweg,2024,2024年10月,28.8,31,NO2,10,*,Urban,Amsterdam-Haarlemmerweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2024,2024年10月,35.6,31,NO2,10,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2024,2024年9月,12.7,30,NO2,9,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2024,2024年9月,21.5,25,NO2,9,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2024,2024年9月,19.1,30,NO2,9,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Sportpark Ookmeer (Osdorp),2024,2024年9月,12.5,30,NO2,9,*,Urban,Amsterdam-Sportpark Ookmeer (Osdorp),Background
+Netherlands,Amsterdam (NL),Amsterdam-Oude Schans,2024,2024年9月,16.5,30,NO2,9,*,Urban,Amsterdam-Oude Schans,Background
+Netherlands,Amsterdam (NL),Amsterdam-Nieuwendammerdijk,2024,2024年9月,11.0,30,NO2,9,*,Urban,Amsterdam-Nieuwendammerdijk,Background
+Netherlands,Amsterdam (NL),Amsterdam-Kantershof (Zuid Oost),2024,2024年9月,11.1,30,NO2,9,*,Urban,Amsterdam-Kantershof (Zuid Oost),Background
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2024,2024年9月,24.8,30,NO2,9,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Haarlemmerweg,2024,2024年9月,23.7,30,NO2,9,*,Urban,Amsterdam-Haarlemmerweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2024,2024年9月,31.2,30,NO2,9,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2024,2024年8月,10.3,31,NO2,8,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2024,2024年8月,18.9,31,NO2,8,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2024,2024年8月,18.2,31,NO2,8,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Sportpark Ookmeer (Osdorp),2024,2024年8月,9.7,31,NO2,8,*,Urban,Amsterdam-Sportpark Ookmeer (Osdorp),Background
+Netherlands,Amsterdam (NL),Amsterdam-Oude Schans,2024,2024年8月,13.3,31,NO2,8,*,Urban,Amsterdam-Oude Schans,Background
+Netherlands,Amsterdam (NL),Amsterdam-Nieuwendammerdijk,2024,2024年8月,11.5,31,NO2,8,*,Urban,Amsterdam-Nieuwendammerdijk,Background
+Netherlands,Amsterdam (NL),Amsterdam-Kantershof (Zuid Oost),2024,2024年8月,10.8,31,NO2,8,*,Urban,Amsterdam-Kantershof (Zuid Oost),Background
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2024,2024年8月,20.7,31,NO2,8,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Haarlemmerweg,2024,2024年8月,21.5,31,NO2,8,*,Urban,Amsterdam-Haarlemmerweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2024,2024年8月,26.5,31,NO2,8,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2024,2024年7月,10.4,31,NO2,7,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2024,2024年7月,18.5,31,NO2,7,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2024,2024年7月,16.8,31,NO2,7,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Sportpark Ookmeer (Osdorp),2024,2024年7月,9.7,31,NO2,7,*,Urban,Amsterdam-Sportpark Ookmeer (Osdorp),Background
+Netherlands,Amsterdam (NL),Amsterdam-Oude Schans,2024,2024年7月,13.3,31,NO2,7,*,Urban,Amsterdam-Oude Schans,Background
+Netherlands,Amsterdam (NL),Amsterdam-Nieuwendammerdijk,2024,2024年7月,10.1,31,NO2,7,*,Urban,Amsterdam-Nieuwendammerdijk,Background
+Netherlands,Amsterdam (NL),Amsterdam-Kantershof (Zuid Oost),2024,2024年7月,9.5,30,NO2,7,*,Urban,Amsterdam-Kantershof (Zuid Oost),Background
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2024,2024年7月,19.0,25,NO2,7,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Haarlemmerweg,2024,2024年7月,20.0,31,NO2,7,*,Urban,Amsterdam-Haarlemmerweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2024,2024年7月,25.4,31,NO2,7,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2024,2024年6月,10.5,30,NO2,6,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2024,2024年6月,18.3,30,NO2,6,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2024,2024年6月,18.1,30,NO2,6,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Sportpark Ookmeer (Osdorp),2024,2024年6月,9.9,30,NO2,6,*,Urban,Amsterdam-Sportpark Ookmeer (Osdorp),Background
+Netherlands,Amsterdam (NL),Amsterdam-Oude Schans,2024,2024年6月,12.7,30,NO2,6,*,Urban,Amsterdam-Oude Schans,Background
+Netherlands,Amsterdam (NL),Amsterdam-Nieuwendammerdijk,2024,2024年6月,9.8,30,NO2,6,*,Urban,Amsterdam-Nieuwendammerdijk,Background
+Netherlands,Amsterdam (NL),Amsterdam-Kantershof (Zuid Oost),2024,2024年6月,9.2,30,NO2,6,*,Urban,Amsterdam-Kantershof (Zuid Oost),Background
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2024,2024年6月,19.1,30,NO2,6,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Haarlemmerweg,2024,2024年6月,19.6,30,NO2,6,*,Urban,Amsterdam-Haarlemmerweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2024,2024年6月,26.4,30,NO2,6,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2024,2024年5月,13.8,31,NO2,5,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2024,2024年5月,21.8,31,NO2,5,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2024,2024年5月,22.1,31,NO2,5,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Sportpark Ookmeer (Osdorp),2024,2024年5月,12.7,31,NO2,5,*,Urban,Amsterdam-Sportpark Ookmeer (Osdorp),Background
+Netherlands,Amsterdam (NL),Amsterdam-Oude Schans,2024,2024年5月,17.6,31,NO2,5,*,Urban,Amsterdam-Oude Schans,Background
+Netherlands,Amsterdam (NL),Amsterdam-Nieuwendammerdijk,2024,2024年5月,11.3,29,NO2,5,*,Urban,Amsterdam-Nieuwendammerdijk,Background
+Netherlands,Amsterdam (NL),Amsterdam-Kantershof (Zuid Oost),2024,2024年5月,10.4,31,NO2,5,*,Urban,Amsterdam-Kantershof (Zuid Oost),Background
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2024,2024年5月,23.4,31,NO2,5,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Haarlemmerweg,2024,2024年5月,24.6,31,NO2,5,*,Urban,Amsterdam-Haarlemmerweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2024,2024年5月,31.9,31,NO2,5,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2024,2024年4月,12.9,30,NO2,4,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2024,2024年4月,17.3,30,NO2,4,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2024,2024年4月,19.7,30,NO2,4,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Sportpark Ookmeer (Osdorp),2024,2024年4月,11.6,30,NO2,4,*,Urban,Amsterdam-Sportpark Ookmeer (Osdorp),Background
+Netherlands,Amsterdam (NL),Amsterdam-Oude Schans,2024,2024年4月,15.2,30,NO2,4,*,Urban,Amsterdam-Oude Schans,Background
+Netherlands,Amsterdam (NL),Amsterdam-Nieuwendammerdijk,2024,2024年4月,12.8,30,NO2,4,*,Urban,Amsterdam-Nieuwendammerdijk,Background
+Netherlands,Amsterdam (NL),Amsterdam-Kantershof (Zuid Oost),2024,2024年4月,9.7,30,NO2,4,*,Urban,Amsterdam-Kantershof (Zuid Oost),Background
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2024,2024年4月,21.3,30,NO2,4,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Haarlemmerweg,2024,2024年4月,23.3,30,NO2,4,*,Urban,Amsterdam-Haarlemmerweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2024,2024年4月,26.3,30,NO2,4,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2024,2024年3月,16.6,31,NO2,3,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2024,2024年3月,23.0,31,NO2,3,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2024,2024年3月,22.0,31,NO2,3,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Sportpark Ookmeer (Osdorp),2024,2024年3月,15.4,31,NO2,3,*,Urban,Amsterdam-Sportpark Ookmeer (Osdorp),Background
+Netherlands,Amsterdam (NL),Amsterdam-Oude Schans,2024,2024年3月,19.6,31,NO2,3,*,Urban,Amsterdam-Oude Schans,Background
+Netherlands,Amsterdam (NL),Amsterdam-Nieuwendammerdijk,2024,2024年3月,16.7,31,NO2,3,*,Urban,Amsterdam-Nieuwendammerdijk,Background
+Netherlands,Amsterdam (NL),Amsterdam-Kantershof (Zuid Oost),2024,2024年3月,13.8,31,NO2,3,*,Urban,Amsterdam-Kantershof (Zuid Oost),Background
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2024,2024年3月,25.6,31,NO2,3,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Haarlemmerweg,2024,2024年3月,28.0,31,NO2,3,*,Urban,Amsterdam-Haarlemmerweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2024,2024年3月,31.7,31,NO2,3,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2024,2024年2月,17.0,29,NO2,2,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2024,2024年2月,20.1,29,NO2,2,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2024,2024年2月,23.1,29,NO2,2,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Sportpark Ookmeer (Osdorp),2024,2024年2月,16.6,29,NO2,2,*,Urban,Amsterdam-Sportpark Ookmeer (Osdorp),Background
+Netherlands,Amsterdam (NL),Amsterdam-Oude Schans,2024,2024年2月,20.1,29,NO2,2,*,Urban,Amsterdam-Oude Schans,Background
+Netherlands,Amsterdam (NL),Amsterdam-Nieuwendammerdijk,2024,2024年2月,17.7,29,NO2,2,*,Urban,Amsterdam-Nieuwendammerdijk,Background
+Netherlands,Amsterdam (NL),Amsterdam-Kantershof (Zuid Oost),2024,2024年2月,15.3,29,NO2,2,*,Urban,Amsterdam-Kantershof (Zuid Oost),Background
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2024,2024年2月,25.4,29,NO2,2,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Haarlemmerweg,2024,2024年2月,27.7,29,NO2,2,*,Urban,Amsterdam-Haarlemmerweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2024,2024年2月,29.0,29,NO2,2,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2024,2024年1月,21.1,31,NO2,1,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2024,2024年1月,22.9,31,NO2,1,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2024,2024年1月,26.2,31,NO2,1,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Sportpark Ookmeer (Osdorp),2024,2024年1月,18.4,31,NO2,1,*,Urban,Amsterdam-Sportpark Ookmeer (Osdorp),Background
+Netherlands,Amsterdam (NL),Amsterdam-Oude Schans,2024,2024年1月,23.9,31,NO2,1,*,Urban,Amsterdam-Oude Schans,Background
+Netherlands,Amsterdam (NL),Amsterdam-Nieuwendammerdijk,2024,2024年1月,20.1,31,NO2,1,*,Urban,Amsterdam-Nieuwendammerdijk,Background
+Netherlands,Amsterdam (NL),Amsterdam-Kantershof (Zuid Oost),2024,2024年1月,17.8,31,NO2,1,*,Urban,Amsterdam-Kantershof (Zuid Oost),Background
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2024,2024年1月,27.8,31,NO2,1,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Haarlemmerweg,2024,2024年1月,30.3,31,NO2,1,*,Urban,Amsterdam-Haarlemmerweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2024,2024年1月,30.7,31,NO2,1,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2025,2025年12月,17.3,31,NO2,12,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2025,2025年12月,21.7,31,NO2,12,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2025,2025年12月,21.3,31,NO2,12,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Sportpark Ookmeer (Osdorp),2025,2025年12月,17.8,31,NO2,12,*,Urban,Amsterdam-Sportpark Ookmeer (Osdorp),Background
+Netherlands,Amsterdam (NL),Amsterdam-Oude Schans,2025,2025年12月,20.2,31,NO2,12,*,Urban,Amsterdam-Oude Schans,Background
+Netherlands,Amsterdam (NL),Amsterdam-Nieuwendammerdijk,2025,2025年12月,17.0,31,NO2,12,*,Urban,Amsterdam-Nieuwendammerdijk,Background
+Netherlands,Amsterdam (NL),Amsterdam-Kantershof (Zuid Oost),2025,2025年12月,14.9,31,NO2,12,*,Urban,Amsterdam-Kantershof (Zuid Oost),Background
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2025,2025年12月,23.1,31,NO2,12,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Haarlemmerweg,2025,2025年12月,24.5,31,NO2,12,*,Urban,Amsterdam-Haarlemmerweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2025,2025年12月,27.5,31,NO2,12,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2025,2025年11月,17.7,30,NO2,11,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2025,2025年11月,24.5,30,NO2,11,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2025,2025年11月,24.2,30,NO2,11,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Sportpark Ookmeer (Osdorp),2025,2025年11月,18.9,30,NO2,11,*,Urban,Amsterdam-Sportpark Ookmeer (Osdorp),Background
+Netherlands,Amsterdam (NL),Amsterdam-Oude Schans,2025,2025年11月,20.7,30,NO2,11,*,Urban,Amsterdam-Oude Schans,Background
+Netherlands,Amsterdam (NL),Amsterdam-Nieuwendammerdijk,2025,2025年11月,18.2,30,NO2,11,*,Urban,Amsterdam-Nieuwendammerdijk,Background
+Netherlands,Amsterdam (NL),Amsterdam-Kantershof (Zuid Oost),2025,2025年11月,15.2,30,NO2,11,*,Urban,Amsterdam-Kantershof (Zuid Oost),Background
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2025,2025年11月,25.7,29,NO2,11,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Haarlemmerweg,2025,2025年11月,27.0,30,NO2,11,*,Urban,Amsterdam-Haarlemmerweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2025,2025年11月,31.4,30,NO2,11,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2025,2025年10月,11.9,31,NO2,10,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2025,2025年10月,20.5,28,NO2,10,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2025,2025年10月,17.3,31,NO2,10,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Sportpark Ookmeer (Osdorp),2025,2025年10月,10.4,31,NO2,10,*,Urban,Amsterdam-Sportpark Ookmeer (Osdorp),Background
+Netherlands,Amsterdam (NL),Amsterdam-Oude Schans,2025,2025年10月,14.3,31,NO2,10,*,Urban,Amsterdam-Oude Schans,Background
+Netherlands,Amsterdam (NL),Amsterdam-Nieuwendammerdijk,2025,2025年10月,12.6,31,NO2,10,*,Urban,Amsterdam-Nieuwendammerdijk,Background
+Netherlands,Amsterdam (NL),Amsterdam-Kantershof (Zuid Oost),2025,2025年10月,10.1,23,NO2,10,*,Urban,Amsterdam-Kantershof (Zuid Oost),Background
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2025,2025年10月,20.3,31,NO2,10,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Haarlemmerweg,2025,2025年10月,21.2,31,NO2,10,*,Urban,Amsterdam-Haarlemmerweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2025,2025年10月,24.6,31,NO2,10,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2025,2025年9月,11.3,30,NO2,9,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2025,2025年9月,18.0,30,NO2,9,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2025,2025年9月,17.7,30,NO2,9,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Sportpark Ookmeer (Osdorp),2025,2025年9月,11.4,30,NO2,9,*,Urban,Amsterdam-Sportpark Ookmeer (Osdorp),Background
+Netherlands,Amsterdam (NL),Amsterdam-Oude Schans,2025,2025年9月,12.6,30,NO2,9,*,Urban,Amsterdam-Oude Schans,Background
+Netherlands,Amsterdam (NL),Amsterdam-Nieuwendammerdijk,2025,2025年9月,11.0,30,NO2,9,*,Urban,Amsterdam-Nieuwendammerdijk,Background
+Netherlands,Amsterdam (NL),Amsterdam-Kantershof (Zuid Oost),2025,2025年9月,9.1,19,NO2,9,*,Urban,Amsterdam-Kantershof (Zuid Oost),Background
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2025,2025年9月,19.9,30,NO2,9,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Haarlemmerweg,2025,2025年9月,20.0,30,NO2,9,*,Urban,Amsterdam-Haarlemmerweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2025,2025年9月,24.1,28,NO2,9,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2025,2025年8月,10.5,31,NO2,8,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2025,2025年8月,17.1,31,NO2,8,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2025,2025年8月,16.5,31,NO2,8,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Sportpark Ookmeer (Osdorp),2025,2025年8月,9.9,31,NO2,8,*,Urban,Amsterdam-Sportpark Ookmeer (Osdorp),Background
+Netherlands,Amsterdam (NL),Amsterdam-Oude Schans,2025,2025年8月,13.1,31,NO2,8,*,Urban,Amsterdam-Oude Schans,Background
+Netherlands,Amsterdam (NL),Amsterdam-Nieuwendammerdijk,2025,2025年8月,10.2,31,NO2,8,*,Urban,Amsterdam-Nieuwendammerdijk,Background
+Netherlands,Amsterdam (NL),Amsterdam-Kantershof (Zuid Oost),2025,2025年8月,9.3,31,NO2,8,*,Urban,Amsterdam-Kantershof (Zuid Oost),Background
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2025,2025年8月,17.5,31,NO2,8,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Haarlemmerweg,2025,2025年8月,18.5,31,NO2,8,*,Urban,Amsterdam-Haarlemmerweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2025,2025年8月,20.1,31,NO2,8,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2025,2025年7月,9.8,31,NO2,7,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2025,2025年7月,17.0,31,NO2,7,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2025,2025年7月,14.1,31,NO2,7,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Sportpark Ookmeer (Osdorp),2025,2025年7月,8.5,31,NO2,7,*,Urban,Amsterdam-Sportpark Ookmeer (Osdorp),Background
+Netherlands,Amsterdam (NL),Amsterdam-Oude Schans,2025,2025年7月,11.7,31,NO2,7,*,Urban,Amsterdam-Oude Schans,Background
+Netherlands,Amsterdam (NL),Amsterdam-Nieuwendammerdijk,2025,2025年7月,7.1,24,NO2,7,*,Urban,Amsterdam-Nieuwendammerdijk,Background
+Netherlands,Amsterdam (NL),Amsterdam-Kantershof (Zuid Oost),2025,2025年7月,7.9,31,NO2,7,*,Urban,Amsterdam-Kantershof (Zuid Oost),Background
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2025,2025年7月,16.9,31,NO2,7,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Haarlemmerweg,2025,2025年7月,15.4,31,NO2,7,*,Urban,Amsterdam-Haarlemmerweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2025,2025年7月,19.0,31,NO2,7,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2025,2025年6月,10.1,30,NO2,6,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2025,2025年6月,16.8,30,NO2,6,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2025,2025年6月,14.9,30,NO2,6,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Sportpark Ookmeer (Osdorp),2025,2025年6月,9.0,30,NO2,6,*,Urban,Amsterdam-Sportpark Ookmeer (Osdorp),Background
+Netherlands,Amsterdam (NL),Amsterdam-Oude Schans,2025,2025年6月,11.5,30,NO2,6,*,Urban,Amsterdam-Oude Schans,Background
+Netherlands,Amsterdam (NL),Amsterdam-Nieuwendammerdijk,2025,2025年6月,10.9,25,NO2,6,*,Urban,Amsterdam-Nieuwendammerdijk,Background
+Netherlands,Amsterdam (NL),Amsterdam-Kantershof (Zuid Oost),2025,2025年6月,9.4,30,NO2,6,*,Urban,Amsterdam-Kantershof (Zuid Oost),Background
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2025,2025年6月,18.2,30,NO2,6,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Haarlemmerweg,2025,2025年6月,13.1,30,NO2,6,*,Urban,Amsterdam-Haarlemmerweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2025,2025年6月,20.9,30,NO2,6,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2025,2025年5月,11.1,31,NO2,5,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2025,2025年5月,17.1,31,NO2,5,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2025,2025年5月,14.4,31,NO2,5,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Sportpark Ookmeer (Osdorp),2025,2025年5月,9.8,31,NO2,5,*,Urban,Amsterdam-Sportpark Ookmeer (Osdorp),Background
+Netherlands,Amsterdam (NL),Amsterdam-Oude Schans,2025,2025年5月,13.0,31,NO2,5,*,Urban,Amsterdam-Oude Schans,Background
+Netherlands,Amsterdam (NL),Amsterdam-Nieuwendammerdijk,2025,2025年5月,8.5,31,NO2,5,*,Urban,Amsterdam-Nieuwendammerdijk,Background
+Netherlands,Amsterdam (NL),Amsterdam-Kantershof (Zuid Oost),2025,2025年5月,8.1,31,NO2,5,*,Urban,Amsterdam-Kantershof (Zuid Oost),Background
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2025,2025年5月,17.5,31,NO2,5,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Haarlemmerweg,2025,2025年5月,14.9,31,NO2,5,*,Urban,Amsterdam-Haarlemmerweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2025,2025年5月,25.3,31,NO2,5,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2025,2025年4月,14.4,30,NO2,4,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2025,2025年4月,21.0,30,NO2,4,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2025,2025年4月,17.7,30,NO2,4,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Sportpark Ookmeer (Osdorp),2025,2025年4月,13.3,30,NO2,4,*,Urban,Amsterdam-Sportpark Ookmeer (Osdorp),Background
+Netherlands,Amsterdam (NL),Amsterdam-Oude Schans,2025,2025年4月,17.2,30,NO2,4,*,Urban,Amsterdam-Oude Schans,Background
+Netherlands,Amsterdam (NL),Amsterdam-Nieuwendammerdijk,2025,2025年4月,9.7,30,NO2,4,*,Urban,Amsterdam-Nieuwendammerdijk,Background
+Netherlands,Amsterdam (NL),Amsterdam-Kantershof (Zuid Oost),2025,2025年4月,10.6,30,NO2,4,*,Urban,Amsterdam-Kantershof (Zuid Oost),Background
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2025,2025年4月,20.5,30,NO2,4,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Haarlemmerweg,2025,2025年4月,21.4,30,NO2,4,*,Urban,Amsterdam-Haarlemmerweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2025,2025年4月,33.4,30,NO2,4,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2025,2025年3月,21.9,31,NO2,3,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2025,2025年3月,31.2,31,NO2,3,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2025,2025年3月,27.5,31,NO2,3,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Sportpark Ookmeer (Osdorp),2025,2025年3月,21.4,31,NO2,3,*,Urban,Amsterdam-Sportpark Ookmeer (Osdorp),Background
+Netherlands,Amsterdam (NL),Amsterdam-Oude Schans,2025,2025年3月,24.3,31,NO2,3,*,Urban,Amsterdam-Oude Schans,Background
+Netherlands,Amsterdam (NL),Amsterdam-Nieuwendammerdijk,2025,2025年3月,19.5,31,NO2,3,*,Urban,Amsterdam-Nieuwendammerdijk,Background
+Netherlands,Amsterdam (NL),Amsterdam-Kantershof (Zuid Oost),2025,2025年3月,18.8,31,NO2,3,*,Urban,Amsterdam-Kantershof (Zuid Oost),Background
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2025,2025年3月,31.5,31,NO2,3,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Haarlemmerweg,2025,2025年3月,32.1,31,NO2,3,*,Urban,Amsterdam-Haarlemmerweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2025,2025年3月,41.3,31,NO2,3,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2025,2025年2月,21.7,28,NO2,2,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2025,2025年2月,25.9,28,NO2,2,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2025,2025年2月,23.5,28,NO2,2,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Sportpark Ookmeer (Osdorp),2025,2025年2月,21.4,28,NO2,2,*,Urban,Amsterdam-Sportpark Ookmeer (Osdorp),Background
+Netherlands,Amsterdam (NL),Amsterdam-Oude Schans,2025,2025年2月,22.9,28,NO2,2,*,Urban,Amsterdam-Oude Schans,Background
+Netherlands,Amsterdam (NL),Amsterdam-Nieuwendammerdijk,2025,2025年2月,19.6,28,NO2,2,*,Urban,Amsterdam-Nieuwendammerdijk,Background
+Netherlands,Amsterdam (NL),Amsterdam-Kantershof (Zuid Oost),2025,2025年2月,18.6,28,NO2,2,*,Urban,Amsterdam-Kantershof (Zuid Oost),Background
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2025,2025年2月,27.4,28,NO2,2,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Haarlemmerweg,2025,2025年2月,28.3,28,NO2,2,*,Urban,Amsterdam-Haarlemmerweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2025,2025年2月,35.5,28,NO2,2,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2025,2025年1月,25.6,31,NO2,1,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2025,2025年1月,32.9,31,NO2,1,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2025,2025年1月,30.6,31,NO2,1,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Sportpark Ookmeer (Osdorp),2025,2025年1月,24.7,31,NO2,1,*,Urban,Amsterdam-Sportpark Ookmeer (Osdorp),Background
+Netherlands,Amsterdam (NL),Amsterdam-Oude Schans,2025,2025年1月,30.4,31,NO2,1,*,Urban,Amsterdam-Oude Schans,Background
+Netherlands,Amsterdam (NL),Amsterdam-Nieuwendammerdijk,2025,2025年1月,25.3,29,NO2,1,*,Urban,Amsterdam-Nieuwendammerdijk,Background
+Netherlands,Amsterdam (NL),Amsterdam-Kantershof (Zuid Oost),2025,2025年1月,23.3,31,NO2,1,*,Urban,Amsterdam-Kantershof (Zuid Oost),Background
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2025,2025年1月,34.4,31,NO2,1,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Haarlemmerweg,2025,2025年1月,35.9,31,NO2,1,*,Urban,Amsterdam-Haarlemmerweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2025,2025年1月,38.2,31,NO2,1,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2026,2026年11月,16.5,17,NO2,11,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2026,2026年11月,23.9,17,NO2,11,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2026,2026年11月,23.9,17,NO2,11,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Sportpark Ookmeer (Osdorp),2026,2026年11月,14.6,17,NO2,11,*,Urban,Amsterdam-Sportpark Ookmeer (Osdorp),Background
+Netherlands,Amsterdam (NL),Amsterdam-Oude Schans,2026,2026年11月,21.1,17,NO2,11,*,Urban,Amsterdam-Oude Schans,Background
+Netherlands,Amsterdam (NL),Amsterdam-Nieuwendammerdijk,2026,2026年11月,14.0,17,NO2,11,*,Urban,Amsterdam-Nieuwendammerdijk,Background
+Netherlands,Amsterdam (NL),Amsterdam-Kantershof (Zuid Oost),2026,2026年11月,14.3,17,NO2,11,*,Urban,Amsterdam-Kantershof (Zuid Oost),Background
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2026,2026年11月,26.7,17,NO2,11,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Haarlemmerweg,2026,2026年11月,24.7,17,NO2,11,*,Urban,Amsterdam-Haarlemmerweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2026,2026年11月,30.1,17,NO2,11,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2026,2026年10月,11.9,31,NO2,10,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2026,2026年10月,19.6,31,NO2,10,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2026,2026年10月,19.6,31,NO2,10,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Sportpark Ookmeer (Osdorp),2026,2026年10月,13.3,30,NO2,10,*,Urban,Amsterdam-Sportpark Ookmeer (Osdorp),Background
+Netherlands,Amsterdam (NL),Amsterdam-Oude Schans,2026,2026年10月,15.5,31,NO2,10,*,Urban,Amsterdam-Oude Schans,Background
+Netherlands,Amsterdam (NL),Amsterdam-Nieuwendammerdijk,2026,2026年10月,12.6,31,NO2,10,*,Urban,Amsterdam-Nieuwendammerdijk,Background
+Netherlands,Amsterdam (NL),Amsterdam-Kantershof (Zuid Oost),2026,2026年10月,11.3,31,NO2,10,*,Urban,Amsterdam-Kantershof (Zuid Oost),Background
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2026,2026年10月,22.3,31,NO2,10,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Haarlemmerweg,2026,2026年10月,23.4,31,NO2,10,*,Urban,Amsterdam-Haarlemmerweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2026,2026年10月,25.4,31,NO2,10,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2026,2026年9月,11.0,30,NO2,9,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2026,2026年9月,19.4,30,NO2,9,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2026,2026年9月,18.8,30,NO2,9,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Sportpark Ookmeer (Osdorp),2026,2026年9月,11.5,30,NO2,9,*,Urban,Amsterdam-Sportpark Ookmeer (Osdorp),Background
+Netherlands,Amsterdam (NL),Amsterdam-Oude Schans,2026,2026年9月,14.0,30,NO2,9,*,Urban,Amsterdam-Oude Schans,Background
+Netherlands,Amsterdam (NL),Amsterdam-Nieuwendammerdijk,2026,2026年9月,13.1,30,NO2,9,*,Urban,Amsterdam-Nieuwendammerdijk,Background
+Netherlands,Amsterdam (NL),Amsterdam-Kantershof (Zuid Oost),2026,2026年9月,10.7,30,NO2,9,*,Urban,Amsterdam-Kantershof (Zuid Oost),Background
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2026,2026年9月,21.4,30,NO2,9,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Haarlemmerweg,2026,2026年9月,22.5,30,NO2,9,*,Urban,Amsterdam-Haarlemmerweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2026,2026年9月,24.4,30,NO2,9,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2026,2026年8月,9.0,31,NO2,8,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2026,2026年8月,16.0,31,NO2,8,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2026,2026年8月,15.3,31,NO2,8,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Sportpark Ookmeer (Osdorp),2026,2026年8月,8.7,31,NO2,8,*,Urban,Amsterdam-Sportpark Ookmeer (Osdorp),Background
+Netherlands,Amsterdam (NL),Amsterdam-Oude Schans,2026,2026年8月,10.9,31,NO2,8,*,Urban,Amsterdam-Oude Schans,Background
+Netherlands,Amsterdam (NL),Amsterdam-Nieuwendammerdijk,2026,2026年8月,8.3,31,NO2,8,*,Urban,Amsterdam-Nieuwendammerdijk,Background
+Netherlands,Amsterdam (NL),Amsterdam-Kantershof (Zuid Oost),2026,2026年8月,8.1,31,NO2,8,*,Urban,Amsterdam-Kantershof (Zuid Oost),Background
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2026,2026年8月,18.0,31,NO2,8,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Haarlemmerweg,2026,2026年8月,18.5,31,NO2,8,*,Urban,Amsterdam-Haarlemmerweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2026,2026年8月,22.1,31,NO2,8,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2026,2026年7月,8.5,27,NO2,7,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2026,2026年7月,12.7,27,NO2,7,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2026,2026年7月,12.1,27,NO2,7,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Sportpark Ookmeer (Osdorp),2026,2026年7月,7.0,27,NO2,7,*,Urban,Amsterdam-Sportpark Ookmeer (Osdorp),Background
+Netherlands,Amsterdam (NL),Amsterdam-Oude Schans,2026,2026年7月,9.6,27,NO2,7,*,Urban,Amsterdam-Oude Schans,Background
+Netherlands,Amsterdam (NL),Amsterdam-Nieuwendammerdijk,2026,2026年7月,7.1,27,NO2,7,*,Urban,Amsterdam-Nieuwendammerdijk,Background
+Netherlands,Amsterdam (NL),Amsterdam-Kantershof (Zuid Oost),2026,2026年7月,7.3,27,NO2,7,*,Urban,Amsterdam-Kantershof (Zuid Oost),Background
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2026,2026年7月,14.1,27,NO2,7,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Haarlemmerweg,2026,2026年7月,15.7,27,NO2,7,*,Urban,Amsterdam-Haarlemmerweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2026,2026年7月,16.7,27,NO2,7,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2026,2026年6月,8.1,30,NO2,6,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2026,2026年6月,13.9,30,NO2,6,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2026,2026年6月,12.8,30,NO2,6,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Sportpark Ookmeer (Osdorp),2026,2026年6月,7.1,30,NO2,6,*,Urban,Amsterdam-Sportpark Ookmeer (Osdorp),Background
+Netherlands,Amsterdam (NL),Amsterdam-Oude Schans,2026,2026年6月,9.7,28,NO2,6,*,Urban,Amsterdam-Oude Schans,Background
+Netherlands,Amsterdam (NL),Amsterdam-Nieuwendammerdijk,2026,2026年6月,8.8,28,NO2,6,*,Urban,Amsterdam-Nieuwendammerdijk,Background
+Netherlands,Amsterdam (NL),Amsterdam-Kantershof (Zuid Oost),2026,2026年6月,7.8,30,NO2,6,*,Urban,Amsterdam-Kantershof (Zuid Oost),Background
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2026,2026年6月,15.7,30,NO2,6,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Haarlemmerweg,2026,2026年6月,16.6,30,NO2,6,*,Urban,Amsterdam-Haarlemmerweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2026,2026年6月,18.5,30,NO2,6,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2026,2026年5月,8.3,31,NO2,5,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2026,2026年5月,16.6,31,NO2,5,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2026,2026年5月,14.6,31,NO2,5,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Sportpark Ookmeer (Osdorp),2026,2026年5月,9.2,31,NO2,5,*,Urban,Amsterdam-Sportpark Ookmeer (Osdorp),Background
+Netherlands,Amsterdam (NL),Amsterdam-Oude Schans,2026,2026年5月,11.1,31,NO2,5,*,Urban,Amsterdam-Oude Schans,Background
+Netherlands,Amsterdam (NL),Amsterdam-Nieuwendammerdijk,2026,2026年5月,9.7,31,NO2,5,*,Urban,Amsterdam-Nieuwendammerdijk,Background
+Netherlands,Amsterdam (NL),Amsterdam-Kantershof (Zuid Oost),2026,2026年5月,7.5,31,NO2,5,*,Urban,Amsterdam-Kantershof (Zuid Oost),Background
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2026,2026年5月,17.9,31,NO2,5,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Haarlemmerweg,2026,2026年5月,18.2,31,NO2,5,*,Urban,Amsterdam-Haarlemmerweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2026,2026年5月,22.9,31,NO2,5,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2026,2026年4月,10.4,30,NO2,4,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2026,2026年4月,19.1,29,NO2,4,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2026,2026年4月,16.1,28,NO2,4,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Sportpark Ookmeer (Osdorp),2026,2026年4月,8.9,30,NO2,4,*,Urban,Amsterdam-Sportpark Ookmeer (Osdorp),Background
+Netherlands,Amsterdam (NL),Amsterdam-Oude Schans,2026,2026年4月,13.2,30,NO2,4,*,Urban,Amsterdam-Oude Schans,Background
+Netherlands,Amsterdam (NL),Amsterdam-Nieuwendammerdijk,2026,2026年4月,10.5,30,NO2,4,*,Urban,Amsterdam-Nieuwendammerdijk,Background
+Netherlands,Amsterdam (NL),Amsterdam-Kantershof (Zuid Oost),2026,2026年4月,8.8,30,NO2,4,*,Urban,Amsterdam-Kantershof (Zuid Oost),Background
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2026,2026年4月,18.0,30,NO2,4,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Haarlemmerweg,2026,2026年4月,19.9,30,NO2,4,*,Urban,Amsterdam-Haarlemmerweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2026,2026年4月,25.7,30,NO2,4,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2026,2026年3月,17.7,31,NO2,3,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2026,2026年3月,23.3,30,NO2,3,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2026,2026年3月,23.1,31,NO2,3,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Sportpark Ookmeer (Osdorp),2026,2026年3月,16.6,31,NO2,3,*,Urban,Amsterdam-Sportpark Ookmeer (Osdorp),Background
+Netherlands,Amsterdam (NL),Amsterdam-Oude Schans,2026,2026年3月,20.5,31,NO2,3,*,Urban,Amsterdam-Oude Schans,Background
+Netherlands,Amsterdam (NL),Amsterdam-Nieuwendammerdijk,2026,2026年3月,17.1,31,NO2,3,*,Urban,Amsterdam-Nieuwendammerdijk,Background
+Netherlands,Amsterdam (NL),Amsterdam-Kantershof (Zuid Oost),2026,2026年3月,14.5,31,NO2,3,*,Urban,Amsterdam-Kantershof (Zuid Oost),Background
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2026,2026年3月,26.1,31,NO2,3,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Haarlemmerweg,2026,2026年3月,27.2,31,NO2,3,*,Urban,Amsterdam-Haarlemmerweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2026,2026年3月,31.2,31,NO2,3,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2026,2026年2月,16.0,28,NO2,2,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2026,2026年2月,21.7,28,NO2,2,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2026,2026年2月,19.4,28,NO2,2,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Sportpark Ookmeer (Osdorp),2026,2026年2月,15.6,28,NO2,2,*,Urban,Amsterdam-Sportpark Ookmeer (Osdorp),Background
+Netherlands,Amsterdam (NL),Amsterdam-Oude Schans,2026,2026年2月,18.4,28,NO2,2,*,Urban,Amsterdam-Oude Schans,Background
+Netherlands,Amsterdam (NL),Amsterdam-Nieuwendammerdijk,2026,2026年2月,17.0,28,NO2,2,*,Urban,Amsterdam-Nieuwendammerdijk,Background
+Netherlands,Amsterdam (NL),Amsterdam-Kantershof (Zuid Oost),2026,2026年2月,13.9,28,NO2,2,*,Urban,Amsterdam-Kantershof (Zuid Oost),Background
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2026,2026年2月,22.8,28,NO2,2,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Haarlemmerweg,2026,2026年2月,24.4,28,NO2,2,*,Urban,Amsterdam-Haarlemmerweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2026,2026年2月,25.6,28,NO2,2,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2026,2026年1月,20.9,31,NO2,1,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2026,2026年1月,26.3,31,NO2,1,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2026,2026年1月,25.2,31,NO2,1,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Sportpark Ookmeer (Osdorp),2026,2026年1月,21.7,31,NO2,1,*,Urban,Amsterdam-Sportpark Ookmeer (Osdorp),Background
+Netherlands,Amsterdam (NL),Amsterdam-Oude Schans,2026,2026年1月,23.6,31,NO2,1,*,Urban,Amsterdam-Oude Schans,Background
+Netherlands,Amsterdam (NL),Amsterdam-Nieuwendammerdijk,2026,2026年1月,20.8,31,NO2,1,*,Urban,Amsterdam-Nieuwendammerdijk,Background
+Netherlands,Amsterdam (NL),Amsterdam-Kantershof (Zuid Oost),2026,2026年1月,18.5,31,NO2,1,*,Urban,Amsterdam-Kantershof (Zuid Oost),Background
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2026,2026年1月,26.7,28,NO2,1,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Haarlemmerweg,2026,2026年1月,27.5,31,NO2,1,*,Urban,Amsterdam-Haarlemmerweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2026,2026年1月,29.6,31,NO2,1,*,Urban,Amsterdam-Einsteinweg,Traffic

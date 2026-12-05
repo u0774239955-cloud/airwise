@@ -1,0 +1,211 @@
+﻿Country,City (country),Station name,datebegin 年,datebegin 月,Air Quality Level,Air Quality Level 计数,Air pollutant,CF Month,datebegin,Station area,Station name,Station type
+Netherlands,Amsterdam (NL),Amsterdam-Westerpark,2024,2024年12月,15.8,31,PM10,12,*,Urban,Amsterdam-Westerpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2024,2024年12月,18.0,31,PM10,12,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2024,2024年12月,15.8,31,PM10,12,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2024,2024年12月,14.1,31,PM10,12,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2024,2024年12月,16.6,31,PM10,12,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2024,2024年12月,17.3,31,PM10,12,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Westerpark,2024,2024年11月,16.4,30,PM10,11,*,Urban,Amsterdam-Westerpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2024,2024年11月,19.0,30,PM10,11,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2024,2024年11月,16.8,30,PM10,11,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2024,2024年11月,15.4,30,PM10,11,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2024,2024年11月,18.9,30,PM10,11,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2024,2024年11月,19.0,30,PM10,11,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Westerpark,2024,2024年10月,13.0,31,PM10,10,*,Urban,Amsterdam-Westerpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2024,2024年10月,13.6,31,PM10,10,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2024,2024年10月,14.4,31,PM10,10,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2024,2024年10月,12.6,31,PM10,10,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2024,2024年10月,16.0,31,PM10,10,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2024,2024年10月,16.6,31,PM10,10,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Westerpark,2024,2024年9月,17.3,30,PM10,9,*,Urban,Amsterdam-Westerpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2024,2024年9月,14.9,30,PM10,9,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2024,2024年9月,17.4,30,PM10,9,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2024,2024年9月,13.8,30,PM10,9,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2024,2024年9月,17.0,30,PM10,9,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2024,2024年9月,17.5,30,PM10,9,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Westerpark,2024,2024年8月,14.8,31,PM10,8,*,Urban,Amsterdam-Westerpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2024,2024年8月,16.0,31,PM10,8,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2024,2024年8月,16.0,31,PM10,8,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2024,2024年8月,13.8,31,PM10,8,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2024,2024年8月,14.2,31,PM10,8,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2024,2024年8月,17.5,31,PM10,8,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Westerpark,2024,2024年7月,12.7,31,PM10,7,*,Urban,Amsterdam-Westerpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2024,2024年7月,13.0,31,PM10,7,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2024,2024年7月,13.1,31,PM10,7,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2024,2024年7月,10.2,31,PM10,7,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2024,2024年7月,10.4,31,PM10,7,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2024,2024年7月,14.5,31,PM10,7,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Westerpark,2024,2024年6月,14.8,30,PM10,6,*,Urban,Amsterdam-Westerpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2024,2024年6月,14.9,29,PM10,6,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2024,2024年6月,14.6,30,PM10,6,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2024,2024年6月,14.4,28,PM10,6,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2024,2024年6月,13.4,30,PM10,6,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2024,2024年6月,16.6,29,PM10,6,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Westerpark,2024,2024年5月,15.6,31,PM10,5,*,Urban,Amsterdam-Westerpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2024,2024年5月,15.5,31,PM10,5,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2024,2024年5月,16.3,31,PM10,5,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2024,2024年5月,15.6,31,PM10,5,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2024,2024年5月,13.5,31,PM10,5,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2024,2024年5月,18.2,31,PM10,5,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Westerpark,2024,2024年4月,11.5,30,PM10,4,*,Urban,Amsterdam-Westerpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2024,2024年4月,12.4,30,PM10,4,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2024,2024年4月,11.7,30,PM10,4,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2024,2024年4月,10.6,30,PM10,4,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2024,2024年4月,11.6,30,PM10,4,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2024,2024年4月,13.7,30,PM10,4,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Westerpark,2024,2024年3月,17.4,31,PM10,3,*,Urban,Amsterdam-Westerpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2024,2024年3月,17.9,31,PM10,3,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2024,2024年3月,18.0,31,PM10,3,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2024,2024年3月,15.4,31,PM10,3,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2024,2024年3月,17.1,31,PM10,3,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2024,2024年3月,19.3,31,PM10,3,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Westerpark,2024,2024年2月,15.0,29,PM10,2,*,Urban,Amsterdam-Westerpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2024,2024年2月,15.7,29,PM10,2,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2024,2024年2月,15.6,29,PM10,2,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2024,2024年2月,12.5,29,PM10,2,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2024,2024年2月,14.4,29,PM10,2,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2024,2024年2月,17.1,29,PM10,2,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Westerpark,2024,2024年1月,17.6,31,PM10,1,*,Urban,Amsterdam-Westerpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2024,2024年1月,18.5,31,PM10,1,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2024,2024年1月,17.6,31,PM10,1,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2024,2024年1月,14.2,29,PM10,1,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2024,2024年1月,19.2,29,PM10,1,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2024,2024年1月,19.2,31,PM10,1,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Westerpark,2025,2025年12月,14.3,31,PM10,12,*,Urban,Amsterdam-Westerpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2025,2025年12月,16.0,31,PM10,12,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2025,2025年12月,16.4,31,PM10,12,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2025,2025年12月,14.4,31,PM10,12,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2025,2025年12月,18.7,31,PM10,12,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2025,2025年12月,20.5,31,PM10,12,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Westerpark,2025,2025年11月,11.8,30,PM10,11,*,Urban,Amsterdam-Westerpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2025,2025年11月,13.2,30,PM10,11,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2025,2025年11月,14.1,30,PM10,11,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2025,2025年11月,12.2,30,PM10,11,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2025,2025年11月,16.1,30,PM10,11,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2025,2025年11月,16.8,30,PM10,11,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Westerpark,2025,2025年10月,11.5,31,PM10,10,*,Urban,Amsterdam-Westerpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2025,2025年10月,12.5,31,PM10,10,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2025,2025年10月,13.3,31,PM10,10,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2025,2025年10月,11.2,31,PM10,10,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2025,2025年10月,14.2,31,PM10,10,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2025,2025年10月,16.3,31,PM10,10,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Westerpark,2025,2025年9月,11.3,10,PM10,9,*,Urban,Amsterdam-Westerpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2025,2025年9月,12.5,30,PM10,9,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2025,2025年9月,13.4,30,PM10,9,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2025,2025年9月,12.7,30,PM10,9,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2025,2025年9月,14.8,30,PM10,9,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2025,2025年9月,16.5,28,PM10,9,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Westerpark,2025,2025年8月,13.4,31,PM10,8,*,Urban,Amsterdam-Westerpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2025,2025年8月,14.9,31,PM10,8,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2025,2025年8月,15.0,31,PM10,8,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2025,2025年8月,14.9,31,PM10,8,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2025,2025年8月,16.1,31,PM10,8,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2025,2025年8月,17.3,31,PM10,8,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Westerpark,2025,2025年7月,12.3,31,PM10,7,*,Urban,Amsterdam-Westerpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2025,2025年7月,12.5,31,PM10,7,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2025,2025年7月,13.5,31,PM10,7,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2025,2025年7月,12.3,31,PM10,7,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2025,2025年7月,13.6,31,PM10,7,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2025,2025年7月,15.2,31,PM10,7,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Westerpark,2025,2025年6月,14.3,30,PM10,6,*,Urban,Amsterdam-Westerpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2025,2025年6月,15.4,30,PM10,6,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2025,2025年6月,15.2,30,PM10,6,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2025,2025年6月,14.4,30,PM10,6,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2025,2025年6月,15.4,30,PM10,6,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2025,2025年6月,17.7,29,PM10,6,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Westerpark,2025,2025年5月,17.2,31,PM10,5,*,Urban,Amsterdam-Westerpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2025,2025年5月,18.3,31,PM10,5,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2025,2025年5月,16.1,31,PM10,5,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2025,2025年5月,16.0,31,PM10,5,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2025,2025年5月,16.8,31,PM10,5,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2025,2025年5月,19.6,31,PM10,5,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Westerpark,2025,2025年4月,17.6,30,PM10,4,*,Urban,Amsterdam-Westerpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2025,2025年4月,19.7,30,PM10,4,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2025,2025年4月,16.8,30,PM10,4,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2025,2025年4月,15.8,30,PM10,4,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2025,2025年4月,18.0,30,PM10,4,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2025,2025年4月,22.0,30,PM10,4,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Westerpark,2025,2025年3月,27.5,31,PM10,3,*,Urban,Amsterdam-Westerpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2025,2025年3月,29.5,31,PM10,3,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2025,2025年3月,26.5,31,PM10,3,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2025,2025年3月,25.8,31,PM10,3,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2025,2025年3月,27.5,31,PM10,3,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2025,2025年3月,31.2,31,PM10,3,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Westerpark,2025,2025年2月,25.2,28,PM10,2,*,Urban,Amsterdam-Westerpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2025,2025年2月,28.6,28,PM10,2,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2025,2025年2月,24.9,28,PM10,2,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2025,2025年2月,25.1,28,PM10,2,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2025,2025年2月,25.8,28,PM10,2,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2025,2025年2月,29.2,27,PM10,2,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Westerpark,2025,2025年1月,17.1,31,PM10,1,*,Urban,Amsterdam-Westerpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2025,2025年1月,19.5,31,PM10,1,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2025,2025年1月,17.1,31,PM10,1,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2025,2025年1月,16.9,31,PM10,1,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2025,2025年1月,17.4,31,PM10,1,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2025,2025年1月,21.5,31,PM10,1,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Westerpark,2026,2026年11月,17.6,17,PM10,11,*,Urban,Amsterdam-Westerpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2026,2026年11月,19.0,17,PM10,11,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2026,2026年11月,20.1,17,PM10,11,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2026,2026年11月,18.8,17,PM10,11,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2026,2026年11月,21.1,17,PM10,11,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2026,2026年11月,22.2,13,PM10,11,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Westerpark,2026,2026年10月,12.6,31,PM10,10,*,Urban,Amsterdam-Westerpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2026,2026年10月,12.0,31,PM10,10,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2026,2026年10月,14.9,31,PM10,10,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2026,2026年10月,13.9,31,PM10,10,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2026,2026年10月,15.4,31,PM10,10,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2026,2026年10月,14.7,31,PM10,10,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Westerpark,2026,2026年9月,12.8,30,PM10,9,*,Urban,Amsterdam-Westerpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2026,2026年9月,12.7,30,PM10,9,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2026,2026年9月,15.4,30,PM10,9,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2026,2026年9月,14.9,30,PM10,9,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2026,2026年9月,16.0,30,PM10,9,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2026,2026年9月,15.4,30,PM10,9,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Westerpark,2026,2026年8月,12.5,31,PM10,8,*,Urban,Amsterdam-Westerpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2026,2026年8月,13.6,31,PM10,8,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2026,2026年8月,13.5,31,PM10,8,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2026,2026年8月,13.3,31,PM10,8,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2026,2026年8月,14.6,31,PM10,8,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2026,2026年8月,13.7,31,PM10,8,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Westerpark,2026,2026年7月,13.9,26,PM10,7,*,Urban,Amsterdam-Westerpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2026,2026年7月,13.2,26,PM10,7,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2026,2026年7月,13.6,26,PM10,7,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2026,2026年7月,13.4,26,PM10,7,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2026,2026年7月,14.6,26,PM10,7,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2026,2026年7月,13.8,26,PM10,7,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Westerpark,2026,2026年6月,12.4,30,PM10,6,*,Urban,Amsterdam-Westerpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2026,2026年6月,12.8,30,PM10,6,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2026,2026年6月,16.3,30,PM10,6,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2026,2026年6月,13.7,30,PM10,6,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2026,2026年6月,15.2,30,PM10,6,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2026,2026年6月,16.6,28,PM10,6,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Westerpark,2026,2026年5月,13.4,31,PM10,5,*,Urban,Amsterdam-Westerpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2026,2026年5月,13.9,31,PM10,5,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2026,2026年5月,27.4,31,PM10,5,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2026,2026年5月,14.5,31,PM10,5,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2026,2026年5月,16.5,31,PM10,5,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2026,2026年5月,19.7,31,PM10,5,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Westerpark,2026,2026年4月,14.1,30,PM10,4,*,Urban,Amsterdam-Westerpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2026,2026年4月,14.4,30,PM10,4,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2026,2026年4月,15.8,29,PM10,4,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2026,2026年4月,14.8,30,PM10,4,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2026,2026年4月,17.4,30,PM10,4,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2026,2026年4月,21.9,30,PM10,4,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Westerpark,2026,2026年3月,21.0,31,PM10,3,*,Urban,Amsterdam-Westerpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2026,2026年3月,20.5,31,PM10,3,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2026,2026年3月,23.1,30,PM10,3,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2026,2026年3月,21.8,31,PM10,3,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2026,2026年3月,24.6,31,PM10,3,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2026,2026年3月,28.9,31,PM10,3,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Westerpark,2026,2026年2月,18.8,28,PM10,2,*,Urban,Amsterdam-Westerpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2026,2026年2月,17.7,28,PM10,2,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2026,2026年2月,19.8,28,PM10,2,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2026,2026年2月,18.5,28,PM10,2,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2026,2026年2月,21.4,28,PM10,2,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2026,2026年2月,23.7,28,PM10,2,*,Urban,Amsterdam-Einsteinweg,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Westerpark,2026,2026年1月,19.8,31,PM10,1,*,Urban,Amsterdam-Westerpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Vondelpark,2026,2026年1月,19.2,31,PM10,1,*,Urban,Amsterdam-Vondelpark,Background
+Netherlands,Amsterdam (NL),Amsterdam-Van Diemenstraat,2026,2026年1月,21.5,31,PM10,1,*,Urban,Amsterdam-Van Diemenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Stadhouderskade,2026,2026年1月,20.1,31,PM10,1,*,Urban,Amsterdam-Stadhouderskade,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Jan van Galenstraat,2026,2026年1月,22.5,31,PM10,1,*,Urban,Amsterdam-Jan van Galenstraat,Traffic
+Netherlands,Amsterdam (NL),Amsterdam-Einsteinweg,2026,2026年1月,26.7,31,PM10,1,*,Urban,Amsterdam-Einsteinweg,Traffic

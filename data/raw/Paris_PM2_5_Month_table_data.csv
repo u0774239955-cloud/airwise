@@ -1,0 +1,421 @@
+﻿Country,City (country),Station name,datebegin 年,datebegin 月,Air Quality Level,Air Quality Level 计数,Air pollutant,CF Month,datebegin,Station area,Station name,Station type
+France,Paris (FR),VITRY-SUR-SEINE,2024,2024年12月,11.2,31,PM2.5,12,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),RN20 - MONTLHERY,2024,2024年12月,14.4,31,PM2.5,12,*,Suburban,RN20 - MONTLHERY,Traffic
+France,Paris (FR),PARIS 18eme,2024,2024年12月,10.6,31,PM2.5,12,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2024,2024年12月,12.1,31,PM2.5,12,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),LA DEFENSE,2024,2024年12月,10.1,30,PM2.5,12,*,Urban,LA DEFENSE,Background
+France,Paris (FR),GONESSE,2024,2024年12月,10.0,31,PM2.5,12,*,Suburban,GONESSE,Background
+France,Paris (FR),GENNEVILLIERS,2024,2024年12月,12.2,31,PM2.5,12,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),Boulevard Haussmann,2024,2024年12月,9.6,31,PM2.5,12,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2024,2024年12月,10.7,31,PM2.5,12,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2024,2024年12月,12.5,31,PM2.5,12,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Av Champs Elysees,2024,2024年12月,10.1,31,PM2.5,12,*,Urban,Av Champs Elysees,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2024,2024年12月,18.1,31,PM2.5,12,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2024,2024年11月,12.0,27,PM2.5,11,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),RN20 - MONTLHERY,2024,2024年11月,14.0,28,PM2.5,11,*,Suburban,RN20 - MONTLHERY,Traffic
+France,Paris (FR),PARIS 18eme,2024,2024年11月,10.6,30,PM2.5,11,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2024,2024年11月,13.3,30,PM2.5,11,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),LA DEFENSE,2024,2024年11月,10.7,30,PM2.5,11,*,Urban,LA DEFENSE,Background
+France,Paris (FR),GONESSE,2024,2024年11月,9.3,27,PM2.5,11,*,Suburban,GONESSE,Background
+France,Paris (FR),GENNEVILLIERS,2024,2024年11月,13.5,30,PM2.5,11,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),Boulevard Haussmann,2024,2024年11月,9.9,30,PM2.5,11,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2024,2024年11月,10.4,30,PM2.5,11,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2024,2024年11月,13.5,30,PM2.5,11,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Av Champs Elysees,2024,2024年11月,10.5,30,PM2.5,11,*,Urban,Av Champs Elysees,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2024,2024年11月,17.9,30,PM2.5,11,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2024,2024年10月,7.4,31,PM2.5,10,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),RN20 - MONTLHERY,2024,2024年10月,11.4,31,PM2.5,10,*,Suburban,RN20 - MONTLHERY,Traffic
+France,Paris (FR),PARIS 18eme,2024,2024年10月,6.3,30,PM2.5,10,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2024,2024年10月,9.3,31,PM2.5,10,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),LA DEFENSE,2024,2024年10月,8.3,31,PM2.5,10,*,Urban,LA DEFENSE,Background
+France,Paris (FR),GONESSE,2024,2024年10月,6.1,31,PM2.5,10,*,Suburban,GONESSE,Background
+France,Paris (FR),GENNEVILLIERS,2024,2024年10月,8.8,31,PM2.5,10,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),Boulevard Haussmann,2024,2024年10月,7.6,31,PM2.5,10,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2024,2024年10月,6.9,31,PM2.5,10,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2024,2024年10月,10.3,30,PM2.5,10,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Av Champs Elysees,2024,2024年10月,8.6,31,PM2.5,10,*,Urban,Av Champs Elysees,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2024,2024年10月,15.4,31,PM2.5,10,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2024,2024年9月,7.7,30,PM2.5,9,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),RN20 - MONTLHERY,2024,2024年9月,9.4,30,PM2.5,9,*,Suburban,RN20 - MONTLHERY,Traffic
+France,Paris (FR),PARIS 18eme,2024,2024年9月,6.6,30,PM2.5,9,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2024,2024年9月,9.0,30,PM2.5,9,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),LA DEFENSE,2024,2024年9月,7.8,28,PM2.5,9,*,Urban,LA DEFENSE,Background
+France,Paris (FR),GONESSE,2024,2024年9月,6.2,30,PM2.5,9,*,Suburban,GONESSE,Background
+France,Paris (FR),GENNEVILLIERS,2024,2024年9月,8.1,30,PM2.5,9,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),Boulevard Haussmann,2024,2024年9月,7.3,30,PM2.5,9,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2024,2024年9月,6.8,30,PM2.5,9,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2024,2024年9月,10.2,30,PM2.5,9,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Av Champs Elysees,2024,2024年9月,8.9,30,PM2.5,9,*,Urban,Av Champs Elysees,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2024,2024年9月,12.0,30,PM2.5,9,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2024,2024年8月,7.0,31,PM2.5,8,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),RN20 - MONTLHERY,2024,2024年8月,8.6,31,PM2.5,8,*,Suburban,RN20 - MONTLHERY,Traffic
+France,Paris (FR),PARIS 18eme,2024,2024年8月,5.6,31,PM2.5,8,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2024,2024年8月,8.7,31,PM2.5,8,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),LA DEFENSE,2024,2024年8月,7.5,31,PM2.5,8,*,Urban,LA DEFENSE,Background
+France,Paris (FR),GONESSE,2024,2024年8月,5.7,22,PM2.5,8,*,Suburban,GONESSE,Background
+France,Paris (FR),GENNEVILLIERS,2024,2024年8月,7.4,31,PM2.5,8,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),Boulevard Haussmann,2024,2024年8月,6.7,31,PM2.5,8,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2024,2024年8月,6.5,31,PM2.5,8,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2024,2024年8月,9.1,31,PM2.5,8,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Av Champs Elysees,2024,2024年8月,9.7,30,PM2.5,8,*,Urban,Av Champs Elysees,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2024,2024年8月,10.1,31,PM2.5,8,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2024,2024年7月,5.9,31,PM2.5,7,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),RN20 - MONTLHERY,2024,2024年7月,9.3,31,PM2.5,7,*,Suburban,RN20 - MONTLHERY,Traffic
+France,Paris (FR),PARIS 18eme,2024,2024年7月,5.8,31,PM2.5,7,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2024,2024年7月,7.8,31,PM2.5,7,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),LA DEFENSE,2024,2024年7月,7.2,31,PM2.5,7,*,Urban,LA DEFENSE,Background
+France,Paris (FR),GONESSE,2024,2024年7月,6.2,31,PM2.5,7,*,Suburban,GONESSE,Background
+France,Paris (FR),GENNEVILLIERS,2024,2024年7月,6.6,31,PM2.5,7,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),Boulevard Haussmann,2024,2024年7月,6.9,31,PM2.5,7,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2024,2024年7月,5.6,31,PM2.5,7,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2024,2024年7月,9.1,31,PM2.5,7,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Av Champs Elysees,2024,2024年7月,8.5,31,PM2.5,7,*,Urban,Av Champs Elysees,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2024,2024年7月,12.0,31,PM2.5,7,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2024,2024年6月,7.8,30,PM2.5,6,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),RN20 - MONTLHERY,2024,2024年6月,11.1,30,PM2.5,6,*,Suburban,RN20 - MONTLHERY,Traffic
+France,Paris (FR),PARIS 18eme,2024,2024年6月,7.5,29,PM2.5,6,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2024,2024年6月,9.4,30,PM2.5,6,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),LA DEFENSE,2024,2024年6月,9.1,28,PM2.5,6,*,Urban,LA DEFENSE,Background
+France,Paris (FR),GONESSE,2024,2024年6月,7.2,30,PM2.5,6,*,Suburban,GONESSE,Background
+France,Paris (FR),GENNEVILLIERS,2024,2024年6月,8.1,30,PM2.5,6,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),Boulevard Haussmann,2024,2024年6月,8.2,30,PM2.5,6,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2024,2024年6月,6.9,30,PM2.5,6,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2024,2024年6月,10.1,30,PM2.5,6,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Av Champs Elysees,2024,2024年6月,9.1,28,PM2.5,6,*,Urban,Av Champs Elysees,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2024,2024年6月,14.0,25,PM2.5,6,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2024,2024年5月,7.1,31,PM2.5,5,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),RN20 - MONTLHERY,2024,2024年5月,10.4,31,PM2.5,5,*,Suburban,RN20 - MONTLHERY,Traffic
+France,Paris (FR),PARIS 18eme,2024,2024年5月,5.2,31,PM2.5,5,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2024,2024年5月,8.4,31,PM2.5,5,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),LA DEFENSE,2024,2024年5月,7.6,29,PM2.5,5,*,Urban,LA DEFENSE,Background
+France,Paris (FR),GONESSE,2024,2024年5月,6.6,27,PM2.5,5,*,Suburban,GONESSE,Background
+France,Paris (FR),GENNEVILLIERS,2024,2024年5月,7.6,31,PM2.5,5,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),Boulevard Haussmann,2024,2024年5月,7.1,31,PM2.5,5,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2024,2024年5月,6.5,31,PM2.5,5,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2024,2024年5月,8.9,29,PM2.5,5,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Av Champs Elysees,2024,2024年5月,8.3,31,PM2.5,5,*,Urban,Av Champs Elysees,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2024,2024年5月,13.2,31,PM2.5,5,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2024,2024年4月,5.9,30,PM2.5,4,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),RN20 - MONTLHERY,2024,2024年4月,10.3,30,PM2.5,4,*,Suburban,RN20 - MONTLHERY,Traffic
+France,Paris (FR),PARIS 18eme,2024,2024年4月,4.9,30,PM2.5,4,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2024,2024年4月,6.9,30,PM2.5,4,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),LA DEFENSE,2024,2024年4月,5.3,30,PM2.5,4,*,Urban,LA DEFENSE,Background
+France,Paris (FR),GONESSE,2024,2024年4月,6.2,30,PM2.5,4,*,Suburban,GONESSE,Background
+France,Paris (FR),GENNEVILLIERS,2024,2024年4月,6.1,30,PM2.5,4,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),Boulevard Haussmann,2024,2024年4月,6.1,30,PM2.5,4,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2024,2024年4月,5.2,30,PM2.5,4,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2024,2024年4月,7.9,30,PM2.5,4,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Av Champs Elysees,2024,2024年4月,6.5,30,PM2.5,4,*,Urban,Av Champs Elysees,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2024,2024年4月,11.5,30,PM2.5,4,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2024,2024年3月,7.7,31,PM2.5,3,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),RN20 - MONTLHERY,2024,2024年3月,12.0,31,PM2.5,3,*,Suburban,RN20 - MONTLHERY,Traffic
+France,Paris (FR),PARIS 18eme,2024,2024年3月,7.1,31,PM2.5,3,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2024,2024年3月,8.4,31,PM2.5,3,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),LA DEFENSE,2024,2024年3月,6.9,31,PM2.5,3,*,Urban,LA DEFENSE,Background
+France,Paris (FR),GONESSE,2024,2024年3月,7.6,31,PM2.5,3,*,Suburban,GONESSE,Background
+France,Paris (FR),GENNEVILLIERS,2024,2024年3月,8.5,31,PM2.5,3,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),Boulevard Haussmann,2024,2024年3月,7.1,30,PM2.5,3,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2024,2024年3月,7.3,31,PM2.5,3,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2024,2024年3月,10.3,28,PM2.5,3,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Av Champs Elysees,2024,2024年3月,7.4,31,PM2.5,3,*,Urban,Av Champs Elysees,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2024,2024年3月,12.1,30,PM2.5,3,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2024,2024年2月,8.0,26,PM2.5,2,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),RN20 - MONTLHERY,2024,2024年2月,11.7,28,PM2.5,2,*,Suburban,RN20 - MONTLHERY,Traffic
+France,Paris (FR),PARIS 18eme,2024,2024年2月,5.9,28,PM2.5,2,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2024,2024年2月,8.3,29,PM2.5,2,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),LA DEFENSE,2024,2024年2月,5.6,29,PM2.5,2,*,Urban,LA DEFENSE,Background
+France,Paris (FR),GONESSE,2024,2024年2月,6.8,29,PM2.5,2,*,Suburban,GONESSE,Background
+France,Paris (FR),GENNEVILLIERS,2024,2024年2月,8.0,29,PM2.5,2,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),Boulevard Haussmann,2024,2024年2月,7.0,29,PM2.5,2,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2024,2024年2月,7.1,29,PM2.5,2,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2024,2024年2月,9.7,29,PM2.5,2,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Av Champs Elysees,2024,2024年2月,7.6,29,PM2.5,2,*,Urban,Av Champs Elysees,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2024,2024年2月,10.6,29,PM2.5,2,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2024,2024年1月,14.8,31,PM2.5,1,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),RN20 - MONTLHERY,2024,2024年1月,18.6,31,PM2.5,1,*,Suburban,RN20 - MONTLHERY,Traffic
+France,Paris (FR),PARIS 18eme,2024,2024年1月,12.7,31,PM2.5,1,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2024,2024年1月,14.7,31,PM2.5,1,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),LA DEFENSE,2024,2024年1月,12.1,31,PM2.5,1,*,Urban,LA DEFENSE,Background
+France,Paris (FR),GONESSE,2024,2024年1月,13.2,31,PM2.5,1,*,Suburban,GONESSE,Background
+France,Paris (FR),GENNEVILLIERS,2024,2024年1月,15.9,31,PM2.5,1,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),Boulevard Haussmann,2024,2024年1月,11.3,29,PM2.5,1,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2024,2024年1月,13.7,31,PM2.5,1,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2024,2024年1月,13.9,31,PM2.5,1,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Av Champs Elysees,2024,2024年1月,14.2,31,PM2.5,1,*,Urban,Av Champs Elysees,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2024,2024年1月,17.6,31,PM2.5,1,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2025,2025年12月,12.7,31,PM2.5,12,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),RN20 - MONTLHERY,2025,2025年12月,17.1,31,PM2.5,12,*,Suburban,RN20 - MONTLHERY,Traffic
+France,Paris (FR),PARIS 18eme,2025,2025年12月,10.7,31,PM2.5,12,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2025,2025年12月,12.9,31,PM2.5,12,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),LA DEFENSE,2025,2025年12月,14.0,31,PM2.5,12,*,Urban,LA DEFENSE,Background
+France,Paris (FR),GONESSE,2025,2025年12月,11.4,31,PM2.5,12,*,Suburban,GONESSE,Background
+France,Paris (FR),GENNEVILLIERS,2025,2025年12月,13.5,31,PM2.5,12,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),Boulevard Haussmann,2025,2025年12月,10.9,31,PM2.5,12,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2025,2025年12月,12.8,31,PM2.5,12,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2025,2025年12月,13.1,31,PM2.5,12,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Av Champs Elysees,2025,2025年12月,11.0,31,PM2.5,12,*,Urban,Av Champs Elysees,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2025,2025年12月,15.0,31,PM2.5,12,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2025,2025年11月,8.8,30,PM2.5,11,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),RN20 - MONTLHERY,2025,2025年11月,14.5,30,PM2.5,11,*,Suburban,RN20 - MONTLHERY,Traffic
+France,Paris (FR),PARIS 18eme,2025,2025年11月,8.7,30,PM2.5,11,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2025,2025年11月,9.5,30,PM2.5,11,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),LA DEFENSE,2025,2025年11月,10.6,27,PM2.5,11,*,Urban,LA DEFENSE,Background
+France,Paris (FR),GONESSE,2025,2025年11月,8.6,30,PM2.5,11,*,Suburban,GONESSE,Background
+France,Paris (FR),GENNEVILLIERS,2025,2025年11月,9.1,30,PM2.5,11,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),Boulevard Haussmann,2025,2025年11月,8.6,28,PM2.5,11,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2025,2025年11月,8.1,28,PM2.5,11,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2025,2025年11月,10.3,30,PM2.5,11,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Av Champs Elysees,2025,2025年11月,9.2,30,PM2.5,11,*,Urban,Av Champs Elysees,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2025,2025年11月,12.3,30,PM2.5,11,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2025,2025年10月,7.9,31,PM2.5,10,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),RN20 - MONTLHERY,2025,2025年10月,11.9,31,PM2.5,10,*,Suburban,RN20 - MONTLHERY,Traffic
+France,Paris (FR),PARIS 18eme,2025,2025年10月,7.8,31,PM2.5,10,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2025,2025年10月,9.5,31,PM2.5,10,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),LA DEFENSE,2025,2025年10月,10.5,26,PM2.5,10,*,Urban,LA DEFENSE,Background
+France,Paris (FR),GONESSE,2025,2025年10月,6.7,31,PM2.5,10,*,Suburban,GONESSE,Background
+France,Paris (FR),GENNEVILLIERS,2025,2025年10月,8.2,31,PM2.5,10,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),Boulevard Haussmann,2025,2025年10月,7.0,31,PM2.5,10,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2025,2025年10月,7.8,31,PM2.5,10,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2025,2025年10月,9.6,31,PM2.5,10,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Av Champs Elysees,2025,2025年10月,8.4,31,PM2.5,10,*,Urban,Av Champs Elysees,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2025,2025年10月,10.6,31,PM2.5,10,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2025,2025年9月,5.4,30,PM2.5,9,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),RN20 - MONTLHERY,2025,2025年9月,9.5,30,PM2.5,9,*,Suburban,RN20 - MONTLHERY,Traffic
+France,Paris (FR),PARIS 18eme,2025,2025年9月,5.8,30,PM2.5,9,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2025,2025年9月,6.8,30,PM2.5,9,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),LA DEFENSE,2025,2025年9月,6.7,30,PM2.5,9,*,Urban,LA DEFENSE,Background
+France,Paris (FR),GONESSE,2025,2025年9月,5.1,30,PM2.5,9,*,Suburban,GONESSE,Background
+France,Paris (FR),GENNEVILLIERS,2025,2025年9月,5.5,30,PM2.5,9,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),Boulevard Haussmann,2025,2025年9月,5.8,30,PM2.5,9,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2025,2025年9月,5.4,30,PM2.5,9,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2025,2025年9月,7.3,30,PM2.5,9,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Av Champs Elysees,2025,2025年9月,7.4,30,PM2.5,9,*,Urban,Av Champs Elysees,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2025,2025年9月,8.1,30,PM2.5,9,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2025,2025年8月,7.7,31,PM2.5,8,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),RN20 - MONTLHERY,2025,2025年8月,9.8,31,PM2.5,8,*,Suburban,RN20 - MONTLHERY,Traffic
+France,Paris (FR),PARIS 18eme,2025,2025年8月,6.1,30,PM2.5,8,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2025,2025年8月,8.0,24,PM2.5,8,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),LA DEFENSE,2025,2025年8月,9.9,31,PM2.5,8,*,Urban,LA DEFENSE,Background
+France,Paris (FR),GONESSE,2025,2025年8月,6.9,31,PM2.5,8,*,Suburban,GONESSE,Background
+France,Paris (FR),GENNEVILLIERS,2025,2025年8月,7.9,31,PM2.5,8,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),Boulevard Haussmann,2025,2025年8月,7.6,31,PM2.5,8,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2025,2025年8月,7.7,31,PM2.5,8,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2025,2025年8月,8.3,30,PM2.5,8,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Av Champs Elysees,2025,2025年8月,9.5,30,PM2.5,8,*,Urban,Av Champs Elysees,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2025,2025年8月,8.3,31,PM2.5,8,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2025,2025年7月,6.1,31,PM2.5,7,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),RN20 - MONTLHERY,2025,2025年7月,9.5,31,PM2.5,7,*,Suburban,RN20 - MONTLHERY,Traffic
+France,Paris (FR),PARIS 18eme,2025,2025年7月,5.4,31,PM2.5,7,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2025,2025年7月,7.4,31,PM2.5,7,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),LA DEFENSE,2025,2025年7月,8.4,31,PM2.5,7,*,Urban,LA DEFENSE,Background
+France,Paris (FR),GONESSE,2025,2025年7月,6.3,31,PM2.5,7,*,Suburban,GONESSE,Background
+France,Paris (FR),GENNEVILLIERS,2025,2025年7月,6.6,31,PM2.5,7,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),Boulevard Haussmann,2025,2025年7月,7.0,31,PM2.5,7,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2025,2025年7月,6.1,31,PM2.5,7,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2025,2025年7月,7.3,31,PM2.5,7,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Av Champs Elysees,2025,2025年7月,8.2,31,PM2.5,7,*,Urban,Av Champs Elysees,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2025,2025年7月,8.6,31,PM2.5,7,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2025,2025年6月,8.1,30,PM2.5,6,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),RN20 - MONTLHERY,2025,2025年6月,11.7,30,PM2.5,6,*,Suburban,RN20 - MONTLHERY,Traffic
+France,Paris (FR),PARIS 18eme,2025,2025年6月,8.0,27,PM2.5,6,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2025,2025年6月,9.8,30,PM2.5,6,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),LA DEFENSE,2025,2025年6月,10.2,29,PM2.5,6,*,Urban,LA DEFENSE,Background
+France,Paris (FR),GONESSE,2025,2025年6月,7.8,29,PM2.5,6,*,Suburban,GONESSE,Background
+France,Paris (FR),GENNEVILLIERS,2025,2025年6月,9.8,30,PM2.5,6,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),Boulevard Haussmann,2025,2025年6月,9.0,30,PM2.5,6,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2025,2025年6月,7.9,30,PM2.5,6,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2025,2025年6月,9.4,30,PM2.5,6,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Av Champs Elysees,2025,2025年6月,10.1,30,PM2.5,6,*,Urban,Av Champs Elysees,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2025,2025年6月,10.4,30,PM2.5,6,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2025,2025年5月,8.3,31,PM2.5,5,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),RN20 - MONTLHERY,2025,2025年5月,11.3,31,PM2.5,5,*,Suburban,RN20 - MONTLHERY,Traffic
+France,Paris (FR),PARIS 18eme,2025,2025年5月,8.2,31,PM2.5,5,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2025,2025年5月,10.3,31,PM2.5,5,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),LA DEFENSE,2025,2025年5月,11.3,28,PM2.5,5,*,Urban,LA DEFENSE,Background
+France,Paris (FR),GONESSE,2025,2025年5月,8.8,30,PM2.5,5,*,Suburban,GONESSE,Background
+France,Paris (FR),GENNEVILLIERS,2025,2025年5月,8.3,31,PM2.5,5,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),Boulevard Haussmann,2025,2025年5月,8.7,31,PM2.5,5,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2025,2025年5月,8.0,31,PM2.5,5,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2025,2025年5月,10.0,31,PM2.5,5,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Av Champs Elysees,2025,2025年5月,12.2,31,PM2.5,5,*,Urban,Av Champs Elysees,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2025,2025年5月,11.2,31,PM2.5,5,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2025,2025年4月,10.4,30,PM2.5,4,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),RN20 - MONTLHERY,2025,2025年4月,12.8,30,PM2.5,4,*,Suburban,RN20 - MONTLHERY,Traffic
+France,Paris (FR),PARIS 18eme,2025,2025年4月,9.6,30,PM2.5,4,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2025,2025年4月,12.4,30,PM2.5,4,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),LA DEFENSE,2025,2025年4月,14.0,30,PM2.5,4,*,Urban,LA DEFENSE,Background
+France,Paris (FR),GONESSE,2025,2025年4月,11.3,30,PM2.5,4,*,Suburban,GONESSE,Background
+France,Paris (FR),GENNEVILLIERS,2025,2025年4月,10.0,30,PM2.5,4,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),Boulevard Haussmann,2025,2025年4月,10.4,28,PM2.5,4,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2025,2025年4月,9.2,28,PM2.5,4,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2025,2025年4月,12.0,27,PM2.5,4,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Av Champs Elysees,2025,2025年4月,14.1,24,PM2.5,4,*,Urban,Av Champs Elysees,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2025,2025年4月,13.1,30,PM2.5,4,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2025,2025年3月,16.1,31,PM2.5,3,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),RN20 - MONTLHERY,2025,2025年3月,20.7,31,PM2.5,3,*,Suburban,RN20 - MONTLHERY,Traffic
+France,Paris (FR),PARIS 18eme,2025,2025年3月,15.5,31,PM2.5,3,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2025,2025年3月,17.5,31,PM2.5,3,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),LA DEFENSE,2025,2025年3月,15.0,30,PM2.5,3,*,Urban,LA DEFENSE,Background
+France,Paris (FR),GONESSE,2025,2025年3月,15.5,31,PM2.5,3,*,Suburban,GONESSE,Background
+France,Paris (FR),GENNEVILLIERS,2025,2025年3月,16.6,31,PM2.5,3,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),Boulevard Haussmann,2025,2025年3月,14.5,31,PM2.5,3,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2025,2025年3月,15.2,31,PM2.5,3,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2025,2025年3月,15.9,31,PM2.5,3,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Av Champs Elysees,2025,2025年3月,17.6,31,PM2.5,3,*,Urban,Av Champs Elysees,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2025,2025年3月,18.6,31,PM2.5,3,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2025,2025年2月,17.5,28,PM2.5,2,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),RN20 - MONTLHERY,2025,2025年2月,23.0,28,PM2.5,2,*,Suburban,RN20 - MONTLHERY,Traffic
+France,Paris (FR),PARIS 18eme,2025,2025年2月,17.3,28,PM2.5,2,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2025,2025年2月,18.7,28,PM2.5,2,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),LA DEFENSE,2025,2025年2月,15.9,28,PM2.5,2,*,Urban,LA DEFENSE,Background
+France,Paris (FR),GONESSE,2025,2025年2月,16.3,28,PM2.5,2,*,Suburban,GONESSE,Background
+France,Paris (FR),GENNEVILLIERS,2025,2025年2月,19.2,23,PM2.5,2,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),Boulevard Haussmann,2025,2025年2月,14.2,28,PM2.5,2,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2025,2025年2月,17.7,28,PM2.5,2,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2025,2025年2月,18.0,28,PM2.5,2,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Av Champs Elysees,2025,2025年2月,17.7,28,PM2.5,2,*,Urban,Av Champs Elysees,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2025,2025年2月,21.1,28,PM2.5,2,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2025,2025年1月,14.1,31,PM2.5,1,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),RN20 - MONTLHERY,2025,2025年1月,20.2,31,PM2.5,1,*,Suburban,RN20 - MONTLHERY,Traffic
+France,Paris (FR),PARIS 18eme,2025,2025年1月,14.4,31,PM2.5,1,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2025,2025年1月,14.4,31,PM2.5,1,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),LA DEFENSE,2025,2025年1月,13.0,31,PM2.5,1,*,Urban,LA DEFENSE,Background
+France,Paris (FR),GONESSE,2025,2025年1月,13.5,31,PM2.5,1,*,Suburban,GONESSE,Background
+France,Paris (FR),GENNEVILLIERS,2025,2025年1月,14.1,6,PM2.5,1,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),Boulevard Haussmann,2025,2025年1月,11.0,31,PM2.5,1,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2025,2025年1月,14.4,31,PM2.5,1,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2025,2025年1月,15.6,31,PM2.5,1,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Av Champs Elysees,2025,2025年1月,13.6,31,PM2.5,1,*,Urban,Av Champs Elysees,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2025,2025年1月,19.6,30,PM2.5,1,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2026,2026年11月,14.1,17,PM2.5,11,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),RN20 - MONTLHERY,2026,2026年11月,17.8,17,PM2.5,11,*,Suburban,RN20 - MONTLHERY,Traffic
+France,Paris (FR),PARIS 18eme,2026,2026年11月,13.4,17,PM2.5,11,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2026,2026年11月,15.4,17,PM2.5,11,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),LA DEFENSE,2026,2026年11月,14.2,17,PM2.5,11,*,Urban,LA DEFENSE,Background
+France,Paris (FR),GONESSE,2026,2026年11月,11.3,17,PM2.5,11,*,Suburban,GONESSE,Background
+France,Paris (FR),GENNEVILLIERS,2026,2026年11月,15.1,17,PM2.5,11,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),Boulevard Haussmann,2026,2026年11月,12.0,17,PM2.5,11,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2026,2026年11月,16.0,17,PM2.5,11,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2026,2026年11月,16.1,17,PM2.5,11,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Av Champs Elysees,2026,2026年11月,12.2,17,PM2.5,11,*,Urban,Av Champs Elysees,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2026,2026年11月,18.0,16,PM2.5,11,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2026,2026年10月,7.4,31,PM2.5,10,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),RN20 - MONTLHERY,2026,2026年10月,12.0,31,PM2.5,10,*,Suburban,RN20 - MONTLHERY,Traffic
+France,Paris (FR),PARIS 18eme,2026,2026年10月,7.4,31,PM2.5,10,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2026,2026年10月,10.2,31,PM2.5,10,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),LA DEFENSE,2026,2026年10月,8.1,31,PM2.5,10,*,Urban,LA DEFENSE,Background
+France,Paris (FR),GONESSE,2026,2026年10月,6.6,31,PM2.5,10,*,Suburban,GONESSE,Background
+France,Paris (FR),GENNEVILLIERS,2026,2026年10月,7.9,31,PM2.5,10,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),Boulevard Haussmann,2026,2026年10月,7.4,31,PM2.5,10,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2026,2026年10月,8.1,31,PM2.5,10,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2026,2026年10月,9.1,31,PM2.5,10,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Av Champs Elysees,2026,2026年10月,7.0,31,PM2.5,10,*,Urban,Av Champs Elysees,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2026,2026年10月,11.7,31,PM2.5,10,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2026,2026年9月,6.4,30,PM2.5,9,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),RN20 - MONTLHERY,2026,2026年9月,10.7,29,PM2.5,9,*,Suburban,RN20 - MONTLHERY,Traffic
+France,Paris (FR),PARIS 18eme,2026,2026年9月,6.7,30,PM2.5,9,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2026,2026年9月,9.4,30,PM2.5,9,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),LA DEFENSE,2026,2026年9月,7.3,30,PM2.5,9,*,Urban,LA DEFENSE,Background
+France,Paris (FR),GONESSE,2026,2026年9月,6.6,30,PM2.5,9,*,Suburban,GONESSE,Background
+France,Paris (FR),GENNEVILLIERS,2026,2026年9月,6.9,30,PM2.5,9,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),Boulevard Haussmann,2026,2026年9月,6.9,30,PM2.5,9,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2026,2026年9月,6.9,30,PM2.5,9,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2026,2026年9月,7.4,30,PM2.5,9,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Av Champs Elysees,2026,2026年9月,8.8,27,PM2.5,9,*,Urban,Av Champs Elysees,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2026,2026年9月,11.1,30,PM2.5,9,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2026,2026年8月,6.3,31,PM2.5,8,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),RN20 - MONTLHERY,2026,2026年8月,10.1,23,PM2.5,8,*,Suburban,RN20 - MONTLHERY,Traffic
+France,Paris (FR),PARIS 18eme,2026,2026年8月,6.4,31,PM2.5,8,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2026,2026年8月,8.9,31,PM2.5,8,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),LA DEFENSE,2026,2026年8月,7.5,28,PM2.5,8,*,Urban,LA DEFENSE,Background
+France,Paris (FR),GONESSE,2026,2026年8月,6.7,31,PM2.5,8,*,Suburban,GONESSE,Background
+France,Paris (FR),GENNEVILLIERS,2026,2026年8月,6.3,31,PM2.5,8,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),Boulevard Haussmann,2026,2026年8月,6.3,31,PM2.5,8,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2026,2026年8月,6.7,31,PM2.5,8,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2026,2026年8月,7.7,30,PM2.5,8,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Av Champs Elysees,2026,2026年8月,11.9,31,PM2.5,8,*,Urban,Av Champs Elysees,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2026,2026年8月,9.7,29,PM2.5,8,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2026,2026年7月,8.1,30,PM2.5,7,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),RN20 - MONTLHERY,2026,2026年7月,12.2,19,PM2.5,7,*,Suburban,RN20 - MONTLHERY,Traffic
+France,Paris (FR),PARIS 18eme,2026,2026年7月,7.8,31,PM2.5,7,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2026,2026年7月,10.7,31,PM2.5,7,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),LA DEFENSE,2026,2026年7月,9.6,31,PM2.5,7,*,Urban,LA DEFENSE,Background
+France,Paris (FR),GONESSE,2026,2026年7月,7.6,31,PM2.5,7,*,Suburban,GONESSE,Background
+France,Paris (FR),GENNEVILLIERS,2026,2026年7月,8.0,31,PM2.5,7,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),Boulevard Haussmann,2026,2026年7月,7.8,31,PM2.5,7,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2026,2026年7月,8.2,31,PM2.5,7,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2026,2026年7月,9.3,31,PM2.5,7,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Av Champs Elysees,2026,2026年7月,12.5,31,PM2.5,7,*,Urban,Av Champs Elysees,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2026,2026年7月,10.1,31,PM2.5,7,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2026,2026年6月,7.7,30,PM2.5,6,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),RN20 - MONTLHERY,2026,2026年6月,11.1,30,PM2.5,6,*,Suburban,RN20 - MONTLHERY,Traffic
+France,Paris (FR),PARIS 18eme,2026,2026年6月,7.7,30,PM2.5,6,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2026,2026年6月,10.4,30,PM2.5,6,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),LA DEFENSE,2026,2026年6月,6.9,24,PM2.5,6,*,Urban,LA DEFENSE,Background
+France,Paris (FR),GONESSE,2026,2026年6月,7.9,29,PM2.5,6,*,Suburban,GONESSE,Background
+France,Paris (FR),GENNEVILLIERS,2026,2026年6月,7.5,30,PM2.5,6,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),Boulevard Haussmann,2026,2026年6月,8.1,30,PM2.5,6,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2026,2026年6月,7.7,30,PM2.5,6,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2026,2026年6月,9.2,30,PM2.5,6,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Av Champs Elysees,2026,2026年6月,10.3,30,PM2.5,6,*,Urban,Av Champs Elysees,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2026,2026年6月,11.0,30,PM2.5,6,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2026,2026年5月,8.9,31,PM2.5,5,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),RN20 - MONTLHERY,2026,2026年5月,13.0,31,PM2.5,5,*,Suburban,RN20 - MONTLHERY,Traffic
+France,Paris (FR),PARIS 18eme,2026,2026年5月,9.4,30,PM2.5,5,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2026,2026年5月,10.5,31,PM2.5,5,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),LA DEFENSE,2026,2026年5月,9.2,31,PM2.5,5,*,Urban,LA DEFENSE,Background
+France,Paris (FR),GONESSE,2026,2026年5月,9.0,31,PM2.5,5,*,Suburban,GONESSE,Background
+France,Paris (FR),GENNEVILLIERS,2026,2026年5月,9.6,31,PM2.5,5,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),Boulevard Haussmann,2026,2026年5月,9.7,31,PM2.5,5,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2026,2026年5月,9.3,31,PM2.5,5,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2026,2026年5月,10.4,31,PM2.5,5,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Av Champs Elysees,2026,2026年5月,11.5,29,PM2.5,5,*,Urban,Av Champs Elysees,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2026,2026年5月,13.2,31,PM2.5,5,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2026,2026年4月,8.2,30,PM2.5,4,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),RN20 - MONTLHERY,2026,2026年4月,12.2,29,PM2.5,4,*,Suburban,RN20 - MONTLHERY,Traffic
+France,Paris (FR),PARIS 18eme,2026,2026年4月,8.4,28,PM2.5,4,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2026,2026年4月,10.5,29,PM2.5,4,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),LA DEFENSE,2026,2026年4月,7.8,30,PM2.5,4,*,Urban,LA DEFENSE,Background
+France,Paris (FR),GONESSE,2026,2026年4月,8.1,30,PM2.5,4,*,Suburban,GONESSE,Background
+France,Paris (FR),GENNEVILLIERS,2026,2026年4月,8.5,30,PM2.5,4,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),Boulevard Haussmann,2026,2026年4月,8.9,30,PM2.5,4,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2026,2026年4月,8.8,30,PM2.5,4,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2026,2026年4月,11.2,30,PM2.5,4,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Av Champs Elysees,2026,2026年4月,9.8,30,PM2.5,4,*,Urban,Av Champs Elysees,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2026,2026年4月,11.9,30,PM2.5,4,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2026,2026年3月,16.3,31,PM2.5,3,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),RN20 - MONTLHERY,2026,2026年3月,19.7,31,PM2.5,3,*,Suburban,RN20 - MONTLHERY,Traffic
+France,Paris (FR),PARIS 18eme,2026,2026年3月,14.5,31,PM2.5,3,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2026,2026年3月,17.3,31,PM2.5,3,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),LA DEFENSE,2026,2026年3月,14.5,31,PM2.5,3,*,Urban,LA DEFENSE,Background
+France,Paris (FR),GONESSE,2026,2026年3月,13.2,31,PM2.5,3,*,Suburban,GONESSE,Background
+France,Paris (FR),GENNEVILLIERS,2026,2026年3月,17.3,31,PM2.5,3,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),Boulevard Haussmann,2026,2026年3月,14.1,31,PM2.5,3,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2026,2026年3月,16.5,31,PM2.5,3,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2026,2026年3月,16.7,31,PM2.5,3,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Av Champs Elysees,2026,2026年3月,14.9,31,PM2.5,3,*,Urban,Av Champs Elysees,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2026,2026年3月,18.8,31,PM2.5,3,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2026,2026年2月,6.9,28,PM2.5,2,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),RN20 - MONTLHERY,2026,2026年2月,12.8,28,PM2.5,2,*,Suburban,RN20 - MONTLHERY,Traffic
+France,Paris (FR),PARIS 18eme,2026,2026年2月,7.3,28,PM2.5,2,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2026,2026年2月,7.7,28,PM2.5,2,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),LA DEFENSE,2026,2026年2月,5.2,28,PM2.5,2,*,Urban,LA DEFENSE,Background
+France,Paris (FR),GONESSE,2026,2026年2月,5.5,28,PM2.5,2,*,Suburban,GONESSE,Background
+France,Paris (FR),GENNEVILLIERS,2026,2026年2月,7.4,28,PM2.5,2,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),Boulevard Haussmann,2026,2026年2月,6.5,28,PM2.5,2,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2026,2026年2月,7.0,28,PM2.5,2,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2026,2026年2月,9.6,28,PM2.5,2,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Av Champs Elysees,2026,2026年2月,6.9,28,PM2.5,2,*,Urban,Av Champs Elysees,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2026,2026年2月,11.2,28,PM2.5,2,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2026,2026年1月,11.2,31,PM2.5,1,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),RN20 - MONTLHERY,2026,2026年1月,16.6,31,PM2.5,1,*,Suburban,RN20 - MONTLHERY,Traffic
+France,Paris (FR),PARIS 18eme,2026,2026年1月,9.9,31,PM2.5,1,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2026,2026年1月,10.9,31,PM2.5,1,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),LA DEFENSE,2026,2026年1月,8.6,31,PM2.5,1,*,Urban,LA DEFENSE,Background
+France,Paris (FR),GONESSE,2026,2026年1月,10.5,31,PM2.5,1,*,Suburban,GONESSE,Background
+France,Paris (FR),GENNEVILLIERS,2026,2026年1月,11.7,31,PM2.5,1,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),Boulevard Haussmann,2026,2026年1月,8.8,31,PM2.5,1,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2026,2026年1月,11.7,31,PM2.5,1,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2026,2026年1月,13.0,31,PM2.5,1,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Av Champs Elysees,2026,2026年1月,9.2,31,PM2.5,1,*,Urban,Av Champs Elysees,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2026,2026年1月,14.2,31,PM2.5,1,*,Urban,Auto A1 -Saint-Denis,Traffic

@@ -1,0 +1,529 @@
+﻿Country,City (country),Station name,datebegin 年,datebegin 月,Air Quality Level,Air Quality Level 计数,Air pollutant,CF Month,datebegin,Station area,Station name,Station type
+France,Paris (FR),VITRY-SUR-SEINE,2024,2024年12月,14.6,31,PM10,12,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),TREMBLAY-EN-FRANCE,2024,2024年12月,15.2,31,PM10,12,*,Suburban,TREMBLAY-EN-FRANCE,Background
+France,Paris (FR),RN2-PANTIN,2024,2024年12月,22.4,31,PM10,12,*,Urban,RN2-PANTIN,Traffic
+France,Paris (FR),Place Victor Basch,2024,2024年12月,19.3,31,PM10,12,*,Urban,Place Victor Basch,Traffic
+France,Paris (FR),Place de l'Opéra,2024,2024年12月,17.5,31,PM10,12,*,Urban,Place de l'Opéra,Traffic
+France,Paris (FR),PARIS Stade Lenglen,2024,2024年12月,11.8,9,PM10,12,*,Urban,PARIS Stade Lenglen,Background
+France,Paris (FR),PARIS 18eme,2024,2024年12月,15.8,31,PM10,12,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2024,2024年12月,16.3,31,PM10,12,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),NOGENT-SUR-MARNE,2024,2024年12月,14.4,31,PM10,12,*,Urban,NOGENT-SUR-MARNE,Background
+France,Paris (FR),LOGNES,2024,2024年12月,13.8,31,PM10,12,*,Urban,LOGNES,Background
+France,Paris (FR),GENNEVILLIERS,2024,2024年12月,15.5,31,PM10,12,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),CERGY-PONTOISE,2024,2024年12月,14.0,31,PM10,12,*,Urban,CERGY-PONTOISE,Background
+France,Paris (FR),Boulevard Haussmann,2024,2024年12月,18.8,31,PM10,12,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2024,2024年12月,13.9,31,PM10,12,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2024,2024年12月,19.3,31,PM10,12,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2024,2024年12月,28.1,31,PM10,12,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2024,2024年11月,16.3,27,PM10,11,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),TREMBLAY-EN-FRANCE,2024,2024年11月,14.6,29,PM10,11,*,Suburban,TREMBLAY-EN-FRANCE,Background
+France,Paris (FR),RN2-PANTIN,2024,2024年11月,24.7,28,PM10,11,*,Urban,RN2-PANTIN,Traffic
+France,Paris (FR),Place Victor Basch,2024,2024年11月,27.2,2,PM10,11,*,Urban,Place Victor Basch,Traffic
+France,Paris (FR),Place de l'Opéra,2024,2024年11月,20.4,30,PM10,11,*,Urban,Place de l'Opéra,Traffic
+France,Paris (FR),PARIS 18eme,2024,2024年11月,17.5,30,PM10,11,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2024,2024年11月,19.0,30,PM10,11,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),NOGENT-SUR-MARNE,2024,2024年11月,15.3,30,PM10,11,*,Urban,NOGENT-SUR-MARNE,Background
+France,Paris (FR),LOGNES,2024,2024年11月,14.5,30,PM10,11,*,Urban,LOGNES,Background
+France,Paris (FR),GENNEVILLIERS,2024,2024年11月,18.7,30,PM10,11,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),CERGY-PONTOISE,2024,2024年11月,15.5,30,PM10,11,*,Urban,CERGY-PONTOISE,Background
+France,Paris (FR),Boulevard Haussmann,2024,2024年11月,19.7,30,PM10,11,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2024,2024年11月,14.5,30,PM10,11,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2024,2024年11月,20.8,30,PM10,11,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2024,2024年11月,27.8,30,PM10,11,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2024,2024年10月,12.0,31,PM10,10,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),TREMBLAY-EN-FRANCE,2024,2024年10月,12.1,31,PM10,10,*,Suburban,TREMBLAY-EN-FRANCE,Background
+France,Paris (FR),RN2-PANTIN,2024,2024年10月,21.4,31,PM10,10,*,Urban,RN2-PANTIN,Traffic
+France,Paris (FR),Place de l'Opéra,2024,2024年10月,17.6,31,PM10,10,*,Urban,Place de l'Opéra,Traffic
+France,Paris (FR),PARIS 18eme,2024,2024年10月,12.7,30,PM10,10,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2024,2024年10月,15.5,31,PM10,10,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),NOGENT-SUR-MARNE,2024,2024年10月,12.1,31,PM10,10,*,Urban,NOGENT-SUR-MARNE,Background
+France,Paris (FR),LOGNES,2024,2024年10月,11.8,31,PM10,10,*,Urban,LOGNES,Background
+France,Paris (FR),GENNEVILLIERS,2024,2024年10月,13.9,31,PM10,10,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),CERGY-PONTOISE,2024,2024年10月,9.5,31,PM10,10,*,Urban,CERGY-PONTOISE,Background
+France,Paris (FR),Boulevard Haussmann,2024,2024年10月,18.6,31,PM10,10,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2024,2024年10月,11.5,31,PM10,10,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2024,2024年10月,18.2,30,PM10,10,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2024,2024年10月,24.7,31,PM10,10,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2024,2024年9月,12.8,30,PM10,9,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),TREMBLAY-EN-FRANCE,2024,2024年9月,12.8,30,PM10,9,*,Suburban,TREMBLAY-EN-FRANCE,Background
+France,Paris (FR),RN2-PANTIN,2024,2024年9月,20.9,30,PM10,9,*,Urban,RN2-PANTIN,Traffic
+France,Paris (FR),Place de l'Opéra,2024,2024年9月,17.5,25,PM10,9,*,Urban,Place de l'Opéra,Traffic
+France,Paris (FR),PARIS 18eme,2024,2024年9月,13.9,30,PM10,9,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2024,2024年9月,15.1,30,PM10,9,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),NOGENT-SUR-MARNE,2024,2024年9月,13.0,30,PM10,9,*,Urban,NOGENT-SUR-MARNE,Background
+France,Paris (FR),LOGNES,2024,2024年9月,12.8,30,PM10,9,*,Urban,LOGNES,Background
+France,Paris (FR),GENNEVILLIERS,2024,2024年9月,13.1,30,PM10,9,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),CERGY-PONTOISE,2024,2024年9月,9.3,30,PM10,9,*,Urban,CERGY-PONTOISE,Background
+France,Paris (FR),Boulevard Haussmann,2024,2024年9月,18.9,30,PM10,9,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2024,2024年9月,12.2,30,PM10,9,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2024,2024年9月,19.5,30,PM10,9,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2024,2024年9月,22.7,30,PM10,9,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2024,2024年8月,12.5,31,PM10,8,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),TREMBLAY-EN-FRANCE,2024,2024年8月,12.8,31,PM10,8,*,Suburban,TREMBLAY-EN-FRANCE,Background
+France,Paris (FR),RN2-PANTIN,2024,2024年8月,21.1,31,PM10,8,*,Urban,RN2-PANTIN,Traffic
+France,Paris (FR),Place de l'Opéra,2024,2024年8月,19.3,26,PM10,8,*,Urban,Place de l'Opéra,Traffic
+France,Paris (FR),PARIS 18eme,2024,2024年8月,14.9,31,PM10,8,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2024,2024年8月,15.1,31,PM10,8,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),NOGENT-SUR-MARNE,2024,2024年8月,13.4,31,PM10,8,*,Urban,NOGENT-SUR-MARNE,Background
+France,Paris (FR),LOGNES,2024,2024年8月,13.2,31,PM10,8,*,Urban,LOGNES,Background
+France,Paris (FR),GENNEVILLIERS,2024,2024年8月,13.7,31,PM10,8,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),CERGY-PONTOISE,2024,2024年8月,9.7,31,PM10,8,*,Urban,CERGY-PONTOISE,Background
+France,Paris (FR),Boulevard Haussmann,2024,2024年8月,20.0,31,PM10,8,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2024,2024年8月,12.5,31,PM10,8,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2024,2024年8月,18.4,31,PM10,8,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2024,2024年8月,23.7,31,PM10,8,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2024,2024年7月,12.3,31,PM10,7,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),TREMBLAY-EN-FRANCE,2024,2024年7月,13.0,31,PM10,7,*,Suburban,TREMBLAY-EN-FRANCE,Background
+France,Paris (FR),RN2-PANTIN,2024,2024年7月,24.2,30,PM10,7,*,Urban,RN2-PANTIN,Traffic
+France,Paris (FR),Place de l'Opéra,2024,2024年7月,18.2,31,PM10,7,*,Urban,Place de l'Opéra,Traffic
+France,Paris (FR),PARIS 18eme,2024,2024年7月,15.2,31,PM10,7,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2024,2024年7月,14.6,30,PM10,7,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),NOGENT-SUR-MARNE,2024,2024年7月,14.8,31,PM10,7,*,Urban,NOGENT-SUR-MARNE,Background
+France,Paris (FR),LOGNES,2024,2024年7月,12.4,31,PM10,7,*,Urban,LOGNES,Background
+France,Paris (FR),GENNEVILLIERS,2024,2024年7月,14.2,31,PM10,7,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),CERGY-PONTOISE,2024,2024年7月,9.8,31,PM10,7,*,Urban,CERGY-PONTOISE,Background
+France,Paris (FR),Boulevard Haussmann,2024,2024年7月,21.3,31,PM10,7,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2024,2024年7月,12.9,31,PM10,7,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2024,2024年7月,20.1,31,PM10,7,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2024,2024年7月,25.8,31,PM10,7,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2024,2024年6月,13.0,30,PM10,6,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),TREMBLAY-EN-FRANCE,2024,2024年6月,14.1,30,PM10,6,*,Suburban,TREMBLAY-EN-FRANCE,Background
+France,Paris (FR),RN2-PANTIN,2024,2024年6月,23.8,26,PM10,6,*,Urban,RN2-PANTIN,Traffic
+France,Paris (FR),Place de l'Opéra,2024,2024年6月,22.1,30,PM10,6,*,Urban,Place de l'Opéra,Traffic
+France,Paris (FR),PARIS 18eme,2024,2024年6月,16.4,30,PM10,6,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2024,2024年6月,16.4,30,PM10,6,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),NOGENT-SUR-MARNE,2024,2024年6月,17.9,29,PM10,6,*,Urban,NOGENT-SUR-MARNE,Background
+France,Paris (FR),LOGNES,2024,2024年6月,13.8,30,PM10,6,*,Urban,LOGNES,Background
+France,Paris (FR),GENNEVILLIERS,2024,2024年6月,13.6,30,PM10,6,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),CERGY-PONTOISE,2024,2024年6月,10.1,30,PM10,6,*,Urban,CERGY-PONTOISE,Background
+France,Paris (FR),Boulevard Haussmann,2024,2024年6月,21.0,30,PM10,6,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2024,2024年6月,12.7,30,PM10,6,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2024,2024年6月,23.0,30,PM10,6,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2024,2024年6月,28.0,30,PM10,6,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2024,2024年5月,11.0,31,PM10,5,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),TREMBLAY-EN-FRANCE,2024,2024年5月,10.7,30,PM10,5,*,Suburban,TREMBLAY-EN-FRANCE,Background
+France,Paris (FR),RN2-PANTIN,2024,2024年5月,20.2,31,PM10,5,*,Urban,RN2-PANTIN,Traffic
+France,Paris (FR),Place de l'Opéra,2024,2024年5月,18.5,25,PM10,5,*,Urban,Place de l'Opéra,Traffic
+France,Paris (FR),PARIS Stade Lenglen,2024,2024年5月,12.3,24,PM10,5,*,Urban,PARIS Stade Lenglen,Background
+France,Paris (FR),PARIS 18eme,2024,2024年5月,13.3,31,PM10,5,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2024,2024年5月,14.7,31,PM10,5,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),NOGENT-SUR-MARNE,2024,2024年5月,13.6,30,PM10,5,*,Urban,NOGENT-SUR-MARNE,Background
+France,Paris (FR),LOGNES,2024,2024年5月,10.2,31,PM10,5,*,Urban,LOGNES,Background
+France,Paris (FR),GENNEVILLIERS,2024,2024年5月,11.7,31,PM10,5,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),CERGY-PONTOISE,2024,2024年5月,9.2,30,PM10,5,*,Urban,CERGY-PONTOISE,Background
+France,Paris (FR),Boulevard Haussmann,2024,2024年5月,18.8,31,PM10,5,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2024,2024年5月,11.0,31,PM10,5,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2024,2024年5月,19.7,30,PM10,5,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2024,2024年5月,24.7,31,PM10,5,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2024,2024年4月,10.6,30,PM10,4,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),TREMBLAY-EN-FRANCE,2024,2024年4月,11.6,30,PM10,4,*,Suburban,TREMBLAY-EN-FRANCE,Background
+France,Paris (FR),RN2-PANTIN,2024,2024年4月,21.1,29,PM10,4,*,Urban,RN2-PANTIN,Traffic
+France,Paris (FR),Place de l'Opéra,2024,2024年4月,18.1,30,PM10,4,*,Urban,Place de l'Opéra,Traffic
+France,Paris (FR),PARIS Stade Lenglen,2024,2024年4月,11.9,28,PM10,4,*,Urban,PARIS Stade Lenglen,Background
+France,Paris (FR),PARIS 18eme,2024,2024年4月,13.2,30,PM10,4,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2024,2024年4月,13.1,30,PM10,4,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),NOGENT-SUR-MARNE,2024,2024年4月,12.2,27,PM10,4,*,Urban,NOGENT-SUR-MARNE,Background
+France,Paris (FR),LOGNES,2024,2024年4月,11.4,30,PM10,4,*,Urban,LOGNES,Background
+France,Paris (FR),GENNEVILLIERS,2024,2024年4月,10.7,30,PM10,4,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),CERGY-PONTOISE,2024,2024年4月,8.9,30,PM10,4,*,Urban,CERGY-PONTOISE,Background
+France,Paris (FR),Boulevard Haussmann,2024,2024年4月,21.0,30,PM10,4,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2024,2024年4月,9.7,30,PM10,4,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2024,2024年4月,19.8,30,PM10,4,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2024,2024年4月,25.8,30,PM10,4,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2024,2024年3月,11.0,31,PM10,3,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),TREMBLAY-EN-FRANCE,2024,2024年3月,14.2,31,PM10,3,*,Suburban,TREMBLAY-EN-FRANCE,Background
+France,Paris (FR),RN2-PANTIN,2024,2024年3月,20.9,31,PM10,3,*,Urban,RN2-PANTIN,Traffic
+France,Paris (FR),Place de l'Opéra,2024,2024年3月,19.0,31,PM10,3,*,Urban,Place de l'Opéra,Traffic
+France,Paris (FR),PARIS Stade Lenglen,2024,2024年3月,11.7,28,PM10,3,*,Urban,PARIS Stade Lenglen,Background
+France,Paris (FR),PARIS 18eme,2024,2024年3月,14.0,31,PM10,3,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2024,2024年3月,13.3,31,PM10,3,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),NOGENT-SUR-MARNE,2024,2024年3月,13.1,31,PM10,3,*,Urban,NOGENT-SUR-MARNE,Background
+France,Paris (FR),LOGNES,2024,2024年3月,12.4,31,PM10,3,*,Urban,LOGNES,Background
+France,Paris (FR),GENNEVILLIERS,2024,2024年3月,12.8,31,PM10,3,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),CERGY-PONTOISE,2024,2024年3月,10.2,31,PM10,3,*,Urban,CERGY-PONTOISE,Background
+France,Paris (FR),Boulevard Haussmann,2024,2024年3月,19.9,31,PM10,3,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2024,2024年3月,11.9,31,PM10,3,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2024,2024年3月,20.8,28,PM10,3,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2024,2024年3月,25.7,29,PM10,3,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2024,2024年2月,12.9,26,PM10,2,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),TREMBLAY-EN-FRANCE,2024,2024年2月,13.9,29,PM10,2,*,Suburban,TREMBLAY-EN-FRANCE,Background
+France,Paris (FR),RN2-PANTIN,2024,2024年2月,21.1,29,PM10,2,*,Urban,RN2-PANTIN,Traffic
+France,Paris (FR),Place de l'Opéra,2024,2024年2月,19.8,29,PM10,2,*,Urban,Place de l'Opéra,Traffic
+France,Paris (FR),PARIS Stade Lenglen,2024,2024年2月,12.7,29,PM10,2,*,Urban,PARIS Stade Lenglen,Background
+France,Paris (FR),PARIS 18eme,2024,2024年2月,13.5,28,PM10,2,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2024,2024年2月,14.3,29,PM10,2,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),NOGENT-SUR-MARNE,2024,2024年2月,13.4,29,PM10,2,*,Urban,NOGENT-SUR-MARNE,Background
+France,Paris (FR),LOGNES,2024,2024年2月,13.4,29,PM10,2,*,Urban,LOGNES,Background
+France,Paris (FR),GENNEVILLIERS,2024,2024年2月,13.0,29,PM10,2,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),CERGY-PONTOISE,2024,2024年2月,9.7,29,PM10,2,*,Urban,CERGY-PONTOISE,Background
+France,Paris (FR),Boulevard Haussmann,2024,2024年2月,19.7,29,PM10,2,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2024,2024年2月,12.2,29,PM10,2,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2024,2024年2月,20.5,29,PM10,2,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2024,2024年2月,22.1,29,PM10,2,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2024,2024年1月,18.5,31,PM10,1,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),TREMBLAY-EN-FRANCE,2024,2024年1月,21.2,31,PM10,1,*,Suburban,TREMBLAY-EN-FRANCE,Background
+France,Paris (FR),RN2-PANTIN,2024,2024年1月,27.3,31,PM10,1,*,Urban,RN2-PANTIN,Traffic
+France,Paris (FR),Place Victor Basch,2024,2024年1月,16.2,9,PM10,1,*,Urban,Place Victor Basch,Traffic
+France,Paris (FR),Place de l'Opéra,2024,2024年1月,24.9,31,PM10,1,*,Urban,Place de l'Opéra,Traffic
+France,Paris (FR),PARIS Stade Lenglen,2024,2024年1月,19.8,30,PM10,1,*,Urban,PARIS Stade Lenglen,Background
+France,Paris (FR),PARIS 18eme,2024,2024年1月,20.6,31,PM10,1,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2024,2024年1月,19.7,31,PM10,1,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),NOGENT-SUR-MARNE,2024,2024年1月,19.4,31,PM10,1,*,Urban,NOGENT-SUR-MARNE,Background
+France,Paris (FR),LOGNES,2024,2024年1月,18.2,31,PM10,1,*,Urban,LOGNES,Background
+France,Paris (FR),GENNEVILLIERS,2024,2024年1月,20.6,31,PM10,1,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),CERGY-PONTOISE,2024,2024年1月,18.4,31,PM10,1,*,Urban,CERGY-PONTOISE,Background
+France,Paris (FR),Boulevard Haussmann,2024,2024年1月,24.2,31,PM10,1,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2024,2024年1月,17.5,31,PM10,1,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2024,2024年1月,27.3,31,PM10,1,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2024,2024年1月,31.6,31,PM10,1,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2025,2025年12月,17.0,31,PM10,12,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),TREMBLAY-EN-FRANCE,2025,2025年12月,15.5,31,PM10,12,*,Suburban,TREMBLAY-EN-FRANCE,Background
+France,Paris (FR),Place Victor Basch,2025,2025年12月,20.9,30,PM10,12,*,Urban,Place Victor Basch,Traffic
+France,Paris (FR),Place de l'Opéra,2025,2025年12月,16.0,31,PM10,12,*,Urban,Place de l'Opéra,Traffic
+France,Paris (FR),PARIS Stade Lenglen,2025,2025年12月,13.0,31,PM10,12,*,Urban,PARIS Stade Lenglen,Background
+France,Paris (FR),PARIS 18eme,2025,2025年12月,17.0,31,PM10,12,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2025,2025年12月,17.6,31,PM10,12,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),NOGENT-SUR-MARNE,2025,2025年12月,17.0,31,PM10,12,*,Urban,NOGENT-SUR-MARNE,Background
+France,Paris (FR),LOGNES,2025,2025年12月,14.4,31,PM10,12,*,Urban,LOGNES,Background
+France,Paris (FR),GENNEVILLIERS,2025,2025年12月,18.6,31,PM10,12,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),CERGY-PONTOISE,2025,2025年12月,15.6,31,PM10,12,*,Urban,CERGY-PONTOISE,Background
+France,Paris (FR),Boulevard Haussmann,2025,2025年12月,20.6,31,PM10,12,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2025,2025年12月,17.2,31,PM10,12,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2025,2025年12月,27.7,31,PM10,12,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2025,2025年12月,31.5,30,PM10,12,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2025,2025年11月,13.5,30,PM10,11,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),TREMBLAY-EN-FRANCE,2025,2025年11月,13.1,30,PM10,11,*,Suburban,TREMBLAY-EN-FRANCE,Background
+France,Paris (FR),Place Victor Basch,2025,2025年11月,18.4,30,PM10,11,*,Urban,Place Victor Basch,Traffic
+France,Paris (FR),Place de l'Opéra,2025,2025年11月,17.6,28,PM10,11,*,Urban,Place de l'Opéra,Traffic
+France,Paris (FR),PARIS Stade Lenglen,2025,2025年11月,10.8,30,PM10,11,*,Urban,PARIS Stade Lenglen,Background
+France,Paris (FR),PARIS 18eme,2025,2025年11月,14.4,30,PM10,11,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2025,2025年11月,15.1,30,PM10,11,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),NOGENT-SUR-MARNE,2025,2025年11月,12.0,26,PM10,11,*,Urban,NOGENT-SUR-MARNE,Background
+France,Paris (FR),LOGNES,2025,2025年11月,12.9,30,PM10,11,*,Urban,LOGNES,Background
+France,Paris (FR),GENNEVILLIERS,2025,2025年11月,14.8,30,PM10,11,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),CERGY-PONTOISE,2025,2025年11月,13.7,30,PM10,11,*,Urban,CERGY-PONTOISE,Background
+France,Paris (FR),Boulevard Haussmann,2025,2025年11月,20.0,30,PM10,11,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2025,2025年11月,13.6,28,PM10,11,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2025,2025年11月,22.0,30,PM10,11,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2025,2025年11月,27.4,30,PM10,11,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2025,2025年10月,12.8,31,PM10,10,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),TREMBLAY-EN-FRANCE,2025,2025年10月,11.7,31,PM10,10,*,Suburban,TREMBLAY-EN-FRANCE,Background
+France,Paris (FR),RN2-PANTIN,2025,2025年10月,21.7,27,PM10,10,*,Urban,RN2-PANTIN,Traffic
+France,Paris (FR),Place Victor Basch,2025,2025年10月,17.4,31,PM10,10,*,Urban,Place Victor Basch,Traffic
+France,Paris (FR),Place de l'Opéra,2025,2025年10月,17.9,31,PM10,10,*,Urban,Place de l'Opéra,Traffic
+France,Paris (FR),PARIS Stade Lenglen,2025,2025年10月,11.7,31,PM10,10,*,Urban,PARIS Stade Lenglen,Background
+France,Paris (FR),PARIS 18eme,2025,2025年10月,13.9,30,PM10,10,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2025,2025年10月,14.1,28,PM10,10,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),NOGENT-SUR-MARNE,2025,2025年10月,12.1,31,PM10,10,*,Urban,NOGENT-SUR-MARNE,Background
+France,Paris (FR),LOGNES,2025,2025年10月,12.2,31,PM10,10,*,Urban,LOGNES,Background
+France,Paris (FR),GENNEVILLIERS,2025,2025年10月,13.6,31,PM10,10,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),CERGY-PONTOISE,2025,2025年10月,13.0,31,PM10,10,*,Urban,CERGY-PONTOISE,Background
+France,Paris (FR),Boulevard Haussmann,2025,2025年10月,21.3,31,PM10,10,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2025,2025年10月,13.0,31,PM10,10,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2025,2025年10月,20.7,31,PM10,10,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2025,2025年10月,27.1,31,PM10,10,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2025,2025年9月,10.4,30,PM10,9,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),TREMBLAY-EN-FRANCE,2025,2025年9月,8.5,30,PM10,9,*,Suburban,TREMBLAY-EN-FRANCE,Background
+France,Paris (FR),RN2-PANTIN,2025,2025年9月,19.4,30,PM10,9,*,Urban,RN2-PANTIN,Traffic
+France,Paris (FR),Place Victor Basch,2025,2025年9月,17.0,30,PM10,9,*,Urban,Place Victor Basch,Traffic
+France,Paris (FR),Place de l'Opéra,2025,2025年9月,16.4,30,PM10,9,*,Urban,Place de l'Opéra,Traffic
+France,Paris (FR),PARIS Stade Lenglen,2025,2025年9月,10.0,29,PM10,9,*,Urban,PARIS Stade Lenglen,Background
+France,Paris (FR),PARIS 18eme,2025,2025年9月,11.7,30,PM10,9,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2025,2025年9月,10.8,28,PM10,9,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),NOGENT-SUR-MARNE,2025,2025年9月,11.0,29,PM10,9,*,Urban,NOGENT-SUR-MARNE,Background
+France,Paris (FR),LOGNES,2025,2025年9月,10.6,30,PM10,9,*,Urban,LOGNES,Background
+France,Paris (FR),GENNEVILLIERS,2025,2025年9月,10.6,30,PM10,9,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),CERGY-PONTOISE,2025,2025年9月,10.5,29,PM10,9,*,Urban,CERGY-PONTOISE,Background
+France,Paris (FR),Boulevard Haussmann,2025,2025年9月,19.0,30,PM10,9,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2025,2025年9月,10.9,30,PM10,9,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2025,2025年9月,17.5,30,PM10,9,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2025,2025年9月,23.5,30,PM10,9,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2025,2025年8月,15.3,31,PM10,8,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),TREMBLAY-EN-FRANCE,2025,2025年8月,11.2,31,PM10,8,*,Suburban,TREMBLAY-EN-FRANCE,Background
+France,Paris (FR),RN2-PANTIN,2025,2025年8月,19.1,30,PM10,8,*,Urban,RN2-PANTIN,Traffic
+France,Paris (FR),Place Victor Basch,2025,2025年8月,23.0,31,PM10,8,*,Urban,Place Victor Basch,Traffic
+France,Paris (FR),Place de l'Opéra,2025,2025年8月,20.3,31,PM10,8,*,Urban,Place de l'Opéra,Traffic
+France,Paris (FR),PARIS Stade Lenglen,2025,2025年8月,14.7,31,PM10,8,*,Urban,PARIS Stade Lenglen,Background
+France,Paris (FR),PARIS 18eme,2025,2025年8月,14.1,31,PM10,8,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2025,2025年8月,13.8,18,PM10,8,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),NOGENT-SUR-MARNE,2025,2025年8月,15.2,31,PM10,8,*,Urban,NOGENT-SUR-MARNE,Background
+France,Paris (FR),LOGNES,2025,2025年8月,14.9,31,PM10,8,*,Urban,LOGNES,Background
+France,Paris (FR),GENNEVILLIERS,2025,2025年8月,15.8,31,PM10,8,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),CERGY-PONTOISE,2025,2025年8月,13.8,31,PM10,8,*,Urban,CERGY-PONTOISE,Background
+France,Paris (FR),Boulevard Haussmann,2025,2025年8月,23.9,31,PM10,8,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2025,2025年8月,15.8,31,PM10,8,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2025,2025年8月,22.2,31,PM10,8,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2025,2025年8月,25.5,31,PM10,8,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2025,2025年7月,12.3,31,PM10,7,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),TREMBLAY-EN-FRANCE,2025,2025年7月,10.1,31,PM10,7,*,Suburban,TREMBLAY-EN-FRANCE,Background
+France,Paris (FR),RN2-PANTIN,2025,2025年7月,17.5,31,PM10,7,*,Urban,RN2-PANTIN,Traffic
+France,Paris (FR),Place Victor Basch,2025,2025年7月,19.6,31,PM10,7,*,Urban,Place Victor Basch,Traffic
+France,Paris (FR),Place de l'Opéra,2025,2025年7月,17.8,25,PM10,7,*,Urban,Place de l'Opéra,Traffic
+France,Paris (FR),PARIS Stade Lenglen,2025,2025年7月,12.5,31,PM10,7,*,Urban,PARIS Stade Lenglen,Background
+France,Paris (FR),PARIS 18eme,2025,2025年7月,13.3,31,PM10,7,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2025,2025年7月,13.1,20,PM10,7,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),NOGENT-SUR-MARNE,2025,2025年7月,13.0,31,PM10,7,*,Urban,NOGENT-SUR-MARNE,Background
+France,Paris (FR),LOGNES,2025,2025年7月,13.5,31,PM10,7,*,Urban,LOGNES,Background
+France,Paris (FR),GENNEVILLIERS,2025,2025年7月,12.7,31,PM10,7,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),CERGY-PONTOISE,2025,2025年7月,11.2,31,PM10,7,*,Urban,CERGY-PONTOISE,Background
+France,Paris (FR),Boulevard Haussmann,2025,2025年7月,22.5,31,PM10,7,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2025,2025年7月,12.7,31,PM10,7,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2025,2025年7月,20.3,31,PM10,7,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2025,2025年7月,25.5,31,PM10,7,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2025,2025年6月,14.6,30,PM10,6,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),TREMBLAY-EN-FRANCE,2025,2025年6月,10.8,30,PM10,6,*,Suburban,TREMBLAY-EN-FRANCE,Background
+France,Paris (FR),RN2-PANTIN,2025,2025年6月,25.4,30,PM10,6,*,Urban,RN2-PANTIN,Traffic
+France,Paris (FR),Place Victor Basch,2025,2025年6月,24.4,30,PM10,6,*,Urban,Place Victor Basch,Traffic
+France,Paris (FR),Place de l'Opéra,2025,2025年6月,20.8,25,PM10,6,*,Urban,Place de l'Opéra,Traffic
+France,Paris (FR),PARIS Stade Lenglen,2025,2025年6月,14.0,30,PM10,6,*,Urban,PARIS Stade Lenglen,Background
+France,Paris (FR),PARIS 18eme,2025,2025年6月,17.6,30,PM10,6,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2025,2025年6月,11.4,11,PM10,6,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),NOGENT-SUR-MARNE,2025,2025年6月,14.7,25,PM10,6,*,Urban,NOGENT-SUR-MARNE,Background
+France,Paris (FR),LOGNES,2025,2025年6月,16.0,30,PM10,6,*,Urban,LOGNES,Background
+France,Paris (FR),GENNEVILLIERS,2025,2025年6月,15.7,30,PM10,6,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),CERGY-PONTOISE,2025,2025年6月,13.1,30,PM10,6,*,Urban,CERGY-PONTOISE,Background
+France,Paris (FR),Boulevard Haussmann,2025,2025年6月,26.8,30,PM10,6,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2025,2025年6月,14.7,30,PM10,6,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2025,2025年6月,26.9,30,PM10,6,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2025,2025年6月,30.5,30,PM10,6,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2025,2025年5月,15.1,31,PM10,5,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),TREMBLAY-EN-FRANCE,2025,2025年5月,12.8,31,PM10,5,*,Suburban,TREMBLAY-EN-FRANCE,Background
+France,Paris (FR),RN2-PANTIN,2025,2025年5月,25.7,31,PM10,5,*,Urban,RN2-PANTIN,Traffic
+France,Paris (FR),Place Victor Basch,2025,2025年5月,27.2,30,PM10,5,*,Urban,Place Victor Basch,Traffic
+France,Paris (FR),Place de l'Opéra,2025,2025年5月,21.0,31,PM10,5,*,Urban,Place de l'Opéra,Traffic
+France,Paris (FR),PARIS Stade Lenglen,2025,2025年5月,16.2,31,PM10,5,*,Urban,PARIS Stade Lenglen,Background
+France,Paris (FR),PARIS 18eme,2025,2025年5月,19.6,31,PM10,5,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2025,2025年5月,18.0,28,PM10,5,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),NOGENT-SUR-MARNE,2025,2025年5月,16.1,31,PM10,5,*,Urban,NOGENT-SUR-MARNE,Background
+France,Paris (FR),LOGNES,2025,2025年5月,17.6,31,PM10,5,*,Urban,LOGNES,Background
+France,Paris (FR),GENNEVILLIERS,2025,2025年5月,14.5,31,PM10,5,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),CERGY-PONTOISE,2025,2025年5月,15.8,31,PM10,5,*,Urban,CERGY-PONTOISE,Background
+France,Paris (FR),Boulevard Haussmann,2025,2025年5月,23.7,31,PM10,5,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2025,2025年5月,14.8,31,PM10,5,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2025,2025年5月,27.7,31,PM10,5,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2025,2025年5月,31.8,31,PM10,5,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2025,2025年4月,16.9,30,PM10,4,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),TREMBLAY-EN-FRANCE,2025,2025年4月,13.4,29,PM10,4,*,Suburban,TREMBLAY-EN-FRANCE,Background
+France,Paris (FR),RN2-PANTIN,2025,2025年4月,27.3,30,PM10,4,*,Urban,RN2-PANTIN,Traffic
+France,Paris (FR),Place Victor Basch,2025,2025年4月,25.8,30,PM10,4,*,Urban,Place Victor Basch,Traffic
+France,Paris (FR),Place de l'Opéra,2025,2025年4月,22.8,30,PM10,4,*,Urban,Place de l'Opéra,Traffic
+France,Paris (FR),PARIS Stade Lenglen,2025,2025年4月,17.6,30,PM10,4,*,Urban,PARIS Stade Lenglen,Background
+France,Paris (FR),PARIS 18eme,2025,2025年4月,19.8,30,PM10,4,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2025,2025年4月,20.0,29,PM10,4,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),NOGENT-SUR-MARNE,2025,2025年4月,17.4,30,PM10,4,*,Urban,NOGENT-SUR-MARNE,Background
+France,Paris (FR),LOGNES,2025,2025年4月,15.9,30,PM10,4,*,Urban,LOGNES,Background
+France,Paris (FR),GENNEVILLIERS,2025,2025年4月,16.4,30,PM10,4,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),CERGY-PONTOISE,2025,2025年4月,16.6,30,PM10,4,*,Urban,CERGY-PONTOISE,Background
+France,Paris (FR),Boulevard Haussmann,2025,2025年4月,23.6,26,PM10,4,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2025,2025年4月,16.2,28,PM10,4,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2025,2025年4月,29.4,29,PM10,4,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2025,2025年4月,31.5,30,PM10,4,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2025,2025年3月,21.9,31,PM10,3,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),TREMBLAY-EN-FRANCE,2025,2025年3月,20.0,31,PM10,3,*,Suburban,TREMBLAY-EN-FRANCE,Background
+France,Paris (FR),RN2-PANTIN,2025,2025年3月,32.1,31,PM10,3,*,Urban,RN2-PANTIN,Traffic
+France,Paris (FR),Place Victor Basch,2025,2025年3月,29.8,31,PM10,3,*,Urban,Place Victor Basch,Traffic
+France,Paris (FR),Place de l'Opéra,2025,2025年3月,27.8,31,PM10,3,*,Urban,Place de l'Opéra,Traffic
+France,Paris (FR),PARIS Stade Lenglen,2025,2025年3月,22.1,31,PM10,3,*,Urban,PARIS Stade Lenglen,Background
+France,Paris (FR),PARIS 18eme,2025,2025年3月,23.6,31,PM10,3,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2025,2025年3月,25.4,31,PM10,3,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),NOGENT-SUR-MARNE,2025,2025年3月,17.9,31,PM10,3,*,Urban,NOGENT-SUR-MARNE,Background
+France,Paris (FR),LOGNES,2025,2025年3月,20.6,31,PM10,3,*,Urban,LOGNES,Background
+France,Paris (FR),GENNEVILLIERS,2025,2025年3月,24.4,31,PM10,3,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),CERGY-PONTOISE,2025,2025年3月,22.0,31,PM10,3,*,Urban,CERGY-PONTOISE,Background
+France,Paris (FR),Boulevard Haussmann,2025,2025年3月,26.3,31,PM10,3,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2025,2025年3月,21.8,31,PM10,3,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2025,2025年3月,32.2,31,PM10,3,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2025,2025年3月,35.9,31,PM10,3,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2025,2025年2月,21.1,28,PM10,2,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),TREMBLAY-EN-FRANCE,2025,2025年2月,21.4,28,PM10,2,*,Suburban,TREMBLAY-EN-FRANCE,Background
+France,Paris (FR),RN2-PANTIN,2025,2025年2月,33.3,28,PM10,2,*,Urban,RN2-PANTIN,Traffic
+France,Paris (FR),Place Victor Basch,2025,2025年2月,28.2,28,PM10,2,*,Urban,Place Victor Basch,Traffic
+France,Paris (FR),Place de l'Opéra,2025,2025年2月,26.7,28,PM10,2,*,Urban,Place de l'Opéra,Traffic
+France,Paris (FR),PARIS Stade Lenglen,2025,2025年2月,20.4,28,PM10,2,*,Urban,PARIS Stade Lenglen,Background
+France,Paris (FR),PARIS 18eme,2025,2025年2月,22.7,28,PM10,2,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2025,2025年2月,23.6,28,PM10,2,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),NOGENT-SUR-MARNE,2025,2025年2月,20.6,28,PM10,2,*,Urban,NOGENT-SUR-MARNE,Background
+France,Paris (FR),LOGNES,2025,2025年2月,19.5,28,PM10,2,*,Urban,LOGNES,Background
+France,Paris (FR),GENNEVILLIERS,2025,2025年2月,23.9,23,PM10,2,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),CERGY-PONTOISE,2025,2025年2月,22.6,28,PM10,2,*,Urban,CERGY-PONTOISE,Background
+France,Paris (FR),Boulevard Haussmann,2025,2025年2月,23.3,28,PM10,2,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2025,2025年2月,21.9,28,PM10,2,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2025,2025年2月,30.9,28,PM10,2,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2025,2025年2月,35.2,28,PM10,2,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2025,2025年1月,17.2,31,PM10,1,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),TREMBLAY-EN-FRANCE,2025,2025年1月,19.0,31,PM10,1,*,Suburban,TREMBLAY-EN-FRANCE,Background
+France,Paris (FR),RN2-PANTIN,2025,2025年1月,27.2,31,PM10,1,*,Urban,RN2-PANTIN,Traffic
+France,Paris (FR),Place Victor Basch,2025,2025年1月,22.7,31,PM10,1,*,Urban,Place Victor Basch,Traffic
+France,Paris (FR),Place de l'Opéra,2025,2025年1月,20.8,31,PM10,1,*,Urban,Place de l'Opéra,Traffic
+France,Paris (FR),PARIS Stade Lenglen,2025,2025年1月,15.3,31,PM10,1,*,Urban,PARIS Stade Lenglen,Background
+France,Paris (FR),PARIS 18eme,2025,2025年1月,19.8,31,PM10,1,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2025,2025年1月,18.5,31,PM10,1,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),NOGENT-SUR-MARNE,2025,2025年1月,16.9,31,PM10,1,*,Urban,NOGENT-SUR-MARNE,Background
+France,Paris (FR),LOGNES,2025,2025年1月,16.7,31,PM10,1,*,Urban,LOGNES,Background
+France,Paris (FR),GENNEVILLIERS,2025,2025年1月,16.5,6,PM10,1,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),CERGY-PONTOISE,2025,2025年1月,17.2,31,PM10,1,*,Urban,CERGY-PONTOISE,Background
+France,Paris (FR),Boulevard Haussmann,2025,2025年1月,18.8,31,PM10,1,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2025,2025年1月,17.8,31,PM10,1,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2025,2025年1月,24.7,31,PM10,1,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2025,2025年1月,31.0,30,PM10,1,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2026,2026年11月,18.3,17,PM10,11,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),TREMBLAY-EN-FRANCE,2026,2026年11月,19.2,17,PM10,11,*,Suburban,TREMBLAY-EN-FRANCE,Background
+France,Paris (FR),Place Victor Basch,2026,2026年11月,24.0,16,PM10,11,*,Urban,Place Victor Basch,Traffic
+France,Paris (FR),Place de l'Opéra,2026,2026年11月,23.8,17,PM10,11,*,Urban,Place de l'Opéra,Traffic
+France,Paris (FR),PARIS Stade Lenglen,2026,2026年11月,17.0,17,PM10,11,*,Urban,PARIS Stade Lenglen,Background
+France,Paris (FR),PARIS 18eme,2026,2026年11月,20.2,17,PM10,11,*,Urban,PARIS 18eme,Background
+France,Paris (FR),NOGENT-SUR-MARNE,2026,2026年11月,17.3,17,PM10,11,*,Urban,NOGENT-SUR-MARNE,Background
+France,Paris (FR),LOGNES,2026,2026年11月,13.7,17,PM10,11,*,Urban,LOGNES,Background
+France,Paris (FR),GENNEVILLIERS,2026,2026年11月,19.6,17,PM10,11,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),CERGY-PONTOISE,2026,2026年11月,16.1,16,PM10,11,*,Urban,CERGY-PONTOISE,Background
+France,Paris (FR),Boulevard Haussmann,2026,2026年11月,20.7,17,PM10,11,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2026,2026年11月,20.3,17,PM10,11,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2026,2026年11月,24.7,17,PM10,11,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2026,2026年11月,32.6,16,PM10,11,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2026,2026年10月,13.1,31,PM10,10,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),TREMBLAY-EN-FRANCE,2026,2026年10月,13.7,31,PM10,10,*,Suburban,TREMBLAY-EN-FRANCE,Background
+France,Paris (FR),Place Victor Basch,2026,2026年10月,21.9,31,PM10,10,*,Urban,Place Victor Basch,Traffic
+France,Paris (FR),Place de l'Opéra,2026,2026年10月,22.7,31,PM10,10,*,Urban,Place de l'Opéra,Traffic
+France,Paris (FR),PARIS Stade Lenglen,2026,2026年10月,13.3,31,PM10,10,*,Urban,PARIS Stade Lenglen,Background
+France,Paris (FR),PARIS 18eme,2026,2026年10月,18.8,31,PM10,10,*,Urban,PARIS 18eme,Background
+France,Paris (FR),NOGENT-SUR-MARNE,2026,2026年10月,15.1,31,PM10,10,*,Urban,NOGENT-SUR-MARNE,Background
+France,Paris (FR),LOGNES,2026,2026年10月,12.0,31,PM10,10,*,Urban,LOGNES,Background
+France,Paris (FR),GENNEVILLIERS,2026,2026年10月,14.9,31,PM10,10,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),CERGY-PONTOISE,2026,2026年10月,13.2,30,PM10,10,*,Urban,CERGY-PONTOISE,Background
+France,Paris (FR),Boulevard Haussmann,2026,2026年10月,18.9,31,PM10,10,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2026,2026年10月,14.6,31,PM10,10,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2026,2026年10月,21.4,31,PM10,10,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2026,2026年10月,31.1,31,PM10,10,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2026,2026年9月,14.7,30,PM10,9,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),TREMBLAY-EN-FRANCE,2026,2026年9月,15.1,30,PM10,9,*,Suburban,TREMBLAY-EN-FRANCE,Background
+France,Paris (FR),Place Victor Basch,2026,2026年9月,24.3,30,PM10,9,*,Urban,Place Victor Basch,Traffic
+France,Paris (FR),Place de l'Opéra,2026,2026年9月,24.7,30,PM10,9,*,Urban,Place de l'Opéra,Traffic
+France,Paris (FR),PARIS Stade Lenglen,2026,2026年9月,15.7,30,PM10,9,*,Urban,PARIS Stade Lenglen,Background
+France,Paris (FR),PARIS 18eme,2026,2026年9月,19.4,30,PM10,9,*,Urban,PARIS 18eme,Background
+France,Paris (FR),NOGENT-SUR-MARNE,2026,2026年9月,17.0,30,PM10,9,*,Urban,NOGENT-SUR-MARNE,Background
+France,Paris (FR),LOGNES,2026,2026年9月,14.7,30,PM10,9,*,Urban,LOGNES,Background
+France,Paris (FR),GENNEVILLIERS,2026,2026年9月,16.3,30,PM10,9,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),CERGY-PONTOISE,2026,2026年9月,14.3,30,PM10,9,*,Urban,CERGY-PONTOISE,Background
+France,Paris (FR),Boulevard Haussmann,2026,2026年9月,21.8,30,PM10,9,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2026,2026年9月,16.7,30,PM10,9,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2026,2026年9月,22.5,30,PM10,9,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2026,2026年9月,34.0,30,PM10,9,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2026,2026年8月,14.1,31,PM10,8,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),TREMBLAY-EN-FRANCE,2026,2026年8月,14.6,30,PM10,8,*,Suburban,TREMBLAY-EN-FRANCE,Background
+France,Paris (FR),Place Victor Basch,2026,2026年8月,22.3,31,PM10,8,*,Urban,Place Victor Basch,Traffic
+France,Paris (FR),Place de l'Opéra,2026,2026年8月,22.9,31,PM10,8,*,Urban,Place de l'Opéra,Traffic
+France,Paris (FR),PARIS Stade Lenglen,2026,2026年8月,15.2,31,PM10,8,*,Urban,PARIS Stade Lenglen,Background
+France,Paris (FR),PARIS 18eme,2026,2026年8月,16.7,31,PM10,8,*,Urban,PARIS 18eme,Background
+France,Paris (FR),NOGENT-SUR-MARNE,2026,2026年8月,14.2,30,PM10,8,*,Urban,NOGENT-SUR-MARNE,Background
+France,Paris (FR),LOGNES,2026,2026年8月,12.6,31,PM10,8,*,Urban,LOGNES,Background
+France,Paris (FR),GENNEVILLIERS,2026,2026年8月,14.6,31,PM10,8,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),CERGY-PONTOISE,2026,2026年8月,12.7,31,PM10,8,*,Urban,CERGY-PONTOISE,Background
+France,Paris (FR),Boulevard Haussmann,2026,2026年8月,21.1,31,PM10,8,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2026,2026年8月,16.2,31,PM10,8,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2026,2026年8月,20.3,30,PM10,8,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2026,2026年8月,32.7,31,PM10,8,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2026,2026年7月,18.1,30,PM10,7,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),TREMBLAY-EN-FRANCE,2026,2026年7月,18.2,31,PM10,7,*,Suburban,TREMBLAY-EN-FRANCE,Background
+France,Paris (FR),Place Victor Basch,2026,2026年7月,25.9,31,PM10,7,*,Urban,Place Victor Basch,Traffic
+France,Paris (FR),Place de l'Opéra,2026,2026年7月,26.5,31,PM10,7,*,Urban,Place de l'Opéra,Traffic
+France,Paris (FR),PARIS Stade Lenglen,2026,2026年7月,17.8,31,PM10,7,*,Urban,PARIS Stade Lenglen,Background
+France,Paris (FR),PARIS 18eme,2026,2026年7月,20.6,31,PM10,7,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2026,2026年7月,37.9,16,PM10,7,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),NOGENT-SUR-MARNE,2026,2026年7月,18.0,31,PM10,7,*,Urban,NOGENT-SUR-MARNE,Background
+France,Paris (FR),LOGNES,2026,2026年7月,15.9,31,PM10,7,*,Urban,LOGNES,Background
+France,Paris (FR),GENNEVILLIERS,2026,2026年7月,19.9,31,PM10,7,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),CERGY-PONTOISE,2026,2026年7月,15.4,31,PM10,7,*,Urban,CERGY-PONTOISE,Background
+France,Paris (FR),Boulevard Haussmann,2026,2026年7月,24.4,31,PM10,7,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2026,2026年7月,19.8,31,PM10,7,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2026,2026年7月,26.0,31,PM10,7,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2026,2026年7月,33.3,31,PM10,7,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2026,2026年6月,17.9,30,PM10,6,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),TREMBLAY-EN-FRANCE,2026,2026年6月,16.9,30,PM10,6,*,Suburban,TREMBLAY-EN-FRANCE,Background
+France,Paris (FR),Place Victor Basch,2026,2026年6月,23.5,30,PM10,6,*,Urban,Place Victor Basch,Traffic
+France,Paris (FR),Place de l'Opéra,2026,2026年6月,26.7,30,PM10,6,*,Urban,Place de l'Opéra,Traffic
+France,Paris (FR),PARIS Stade Lenglen,2026,2026年6月,16.8,30,PM10,6,*,Urban,PARIS Stade Lenglen,Background
+France,Paris (FR),PARIS 18eme,2026,2026年6月,18.5,30,PM10,6,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2026,2026年6月,38.4,30,PM10,6,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),NOGENT-SUR-MARNE,2026,2026年6月,17.0,30,PM10,6,*,Urban,NOGENT-SUR-MARNE,Background
+France,Paris (FR),LOGNES,2026,2026年6月,15.1,29,PM10,6,*,Urban,LOGNES,Background
+France,Paris (FR),GENNEVILLIERS,2026,2026年6月,17.7,30,PM10,6,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),CERGY-PONTOISE,2026,2026年6月,15.5,29,PM10,6,*,Urban,CERGY-PONTOISE,Background
+France,Paris (FR),Boulevard Haussmann,2026,2026年6月,23.7,30,PM10,6,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2026,2026年6月,18.1,30,PM10,6,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2026,2026年6月,27.1,30,PM10,6,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2026,2026年6月,31.7,30,PM10,6,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2026,2026年5月,16.5,31,PM10,5,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),TREMBLAY-EN-FRANCE,2026,2026年5月,15.8,31,PM10,5,*,Suburban,TREMBLAY-EN-FRANCE,Background
+France,Paris (FR),Place Victor Basch,2026,2026年5月,24.1,31,PM10,5,*,Urban,Place Victor Basch,Traffic
+France,Paris (FR),Place de l'Opéra,2026,2026年5月,23.3,31,PM10,5,*,Urban,Place de l'Opéra,Traffic
+France,Paris (FR),PARIS Stade Lenglen,2026,2026年5月,15.1,31,PM10,5,*,Urban,PARIS Stade Lenglen,Background
+France,Paris (FR),PARIS 18eme,2026,2026年5月,18.5,31,PM10,5,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2026,2026年5月,24.9,31,PM10,5,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),NOGENT-SUR-MARNE,2026,2026年5月,17.5,29,PM10,5,*,Urban,NOGENT-SUR-MARNE,Background
+France,Paris (FR),LOGNES,2026,2026年5月,13.5,31,PM10,5,*,Urban,LOGNES,Background
+France,Paris (FR),GENNEVILLIERS,2026,2026年5月,17.7,31,PM10,5,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),CERGY-PONTOISE,2026,2026年5月,15.4,31,PM10,5,*,Urban,CERGY-PONTOISE,Background
+France,Paris (FR),Boulevard Haussmann,2026,2026年5月,19.8,31,PM10,5,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2026,2026年5月,16.9,31,PM10,5,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2026,2026年5月,25.3,31,PM10,5,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2026,2026年5月,30.4,31,PM10,5,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2026,2026年4月,16.8,30,PM10,4,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),TREMBLAY-EN-FRANCE,2026,2026年4月,17.0,30,PM10,4,*,Suburban,TREMBLAY-EN-FRANCE,Background
+France,Paris (FR),Place Victor Basch,2026,2026年4月,25.4,30,PM10,4,*,Urban,Place Victor Basch,Traffic
+France,Paris (FR),Place de l'Opéra,2026,2026年4月,24.2,27,PM10,4,*,Urban,Place de l'Opéra,Traffic
+France,Paris (FR),PARIS Stade Lenglen,2026,2026年4月,14.6,30,PM10,4,*,Urban,PARIS Stade Lenglen,Background
+France,Paris (FR),PARIS 18eme,2026,2026年4月,18.9,30,PM10,4,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2026,2026年4月,32.3,29,PM10,4,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),NOGENT-SUR-MARNE,2026,2026年4月,18.2,30,PM10,4,*,Urban,NOGENT-SUR-MARNE,Background
+France,Paris (FR),LOGNES,2026,2026年4月,14.0,29,PM10,4,*,Urban,LOGNES,Background
+France,Paris (FR),GENNEVILLIERS,2026,2026年4月,18.0,30,PM10,4,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),CERGY-PONTOISE,2026,2026年4月,15.1,30,PM10,4,*,Urban,CERGY-PONTOISE,Background
+France,Paris (FR),Boulevard Haussmann,2026,2026年4月,21.7,30,PM10,4,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2026,2026年4月,17.6,30,PM10,4,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2026,2026年4月,53.7,30,PM10,4,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2026,2026年4月,32.7,30,PM10,4,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2026,2026年3月,24.2,31,PM10,3,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),TREMBLAY-EN-FRANCE,2026,2026年3月,24.1,31,PM10,3,*,Suburban,TREMBLAY-EN-FRANCE,Background
+France,Paris (FR),Place Victor Basch,2026,2026年3月,30.8,31,PM10,3,*,Urban,Place Victor Basch,Traffic
+France,Paris (FR),Place de l'Opéra,2026,2026年3月,29.8,31,PM10,3,*,Urban,Place de l'Opéra,Traffic
+France,Paris (FR),PARIS Stade Lenglen,2026,2026年3月,21.5,31,PM10,3,*,Urban,PARIS Stade Lenglen,Background
+France,Paris (FR),PARIS 18eme,2026,2026年3月,24.0,31,PM10,3,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2026,2026年3月,30.6,31,PM10,3,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),NOGENT-SUR-MARNE,2026,2026年3月,23.0,31,PM10,3,*,Urban,NOGENT-SUR-MARNE,Background
+France,Paris (FR),LOGNES,2026,2026年3月,19.5,31,PM10,3,*,Urban,LOGNES,Background
+France,Paris (FR),GENNEVILLIERS,2026,2026年3月,26.1,31,PM10,3,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),CERGY-PONTOISE,2026,2026年3月,23.0,31,PM10,3,*,Urban,CERGY-PONTOISE,Background
+France,Paris (FR),Boulevard Haussmann,2026,2026年3月,27.0,31,PM10,3,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2026,2026年3月,24.2,31,PM10,3,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2026,2026年3月,33.6,31,PM10,3,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2026,2026年3月,40.4,31,PM10,3,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2026,2026年2月,10.4,28,PM10,2,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),TREMBLAY-EN-FRANCE,2026,2026年2月,12.3,28,PM10,2,*,Suburban,TREMBLAY-EN-FRANCE,Background
+France,Paris (FR),Place Victor Basch,2026,2026年2月,16.1,28,PM10,2,*,Urban,Place Victor Basch,Traffic
+France,Paris (FR),Place de l'Opéra,2026,2026年2月,12.1,28,PM10,2,*,Urban,Place de l'Opéra,Traffic
+France,Paris (FR),PARIS Stade Lenglen,2026,2026年2月,8.3,28,PM10,2,*,Urban,PARIS Stade Lenglen,Background
+France,Paris (FR),PARIS 18eme,2026,2026年2月,12.1,28,PM10,2,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2026,2026年2月,12.7,28,PM10,2,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),NOGENT-SUR-MARNE,2026,2026年2月,11.3,26,PM10,2,*,Urban,NOGENT-SUR-MARNE,Background
+France,Paris (FR),LOGNES,2026,2026年2月,9.2,28,PM10,2,*,Urban,LOGNES,Background
+France,Paris (FR),GENNEVILLIERS,2026,2026年2月,11.7,28,PM10,2,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),CERGY-PONTOISE,2026,2026年2月,11.5,28,PM10,2,*,Urban,CERGY-PONTOISE,Background
+France,Paris (FR),Boulevard Haussmann,2026,2026年2月,15.0,28,PM10,2,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2026,2026年2月,10.6,28,PM10,2,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2026,2026年2月,19.2,28,PM10,2,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2026,2026年2月,27.3,28,PM10,2,*,Urban,Auto A1 -Saint-Denis,Traffic
+France,Paris (FR),VITRY-SUR-SEINE,2026,2026年1月,14.7,31,PM10,1,*,Urban,VITRY-SUR-SEINE,Background
+France,Paris (FR),TREMBLAY-EN-FRANCE,2026,2026年1月,15.3,31,PM10,1,*,Suburban,TREMBLAY-EN-FRANCE,Background
+France,Paris (FR),Place Victor Basch,2026,2026年1月,20.7,31,PM10,1,*,Urban,Place Victor Basch,Traffic
+France,Paris (FR),Place de l'Opéra,2026,2026年1月,15.3,31,PM10,1,*,Urban,Place de l'Opéra,Traffic
+France,Paris (FR),PARIS Stade Lenglen,2026,2026年1月,10.6,31,PM10,1,*,Urban,PARIS Stade Lenglen,Background
+France,Paris (FR),PARIS 18eme,2026,2026年1月,15.5,31,PM10,1,*,Urban,PARIS 18eme,Background
+France,Paris (FR),PARIS 1er Les Halles,2026,2026年1月,15.9,31,PM10,1,*,Urban,PARIS 1er Les Halles,Background
+France,Paris (FR),NOGENT-SUR-MARNE,2026,2026年1月,17.7,31,PM10,1,*,Urban,NOGENT-SUR-MARNE,Background
+France,Paris (FR),LOGNES,2026,2026年1月,12.6,31,PM10,1,*,Urban,LOGNES,Background
+France,Paris (FR),GENNEVILLIERS,2026,2026年1月,16.1,31,PM10,1,*,Urban,GENNEVILLIERS,Background
+France,Paris (FR),CERGY-PONTOISE,2026,2026年1月,14.1,31,PM10,1,*,Urban,CERGY-PONTOISE,Background
+France,Paris (FR),Boulevard Haussmann,2026,2026年1月,19.0,31,PM10,1,*,Urban,Boulevard Haussmann,Traffic
+France,Paris (FR),BOBIGNY,2026,2026年1月,15.2,31,PM10,1,*,Urban,BOBIGNY,Background
+France,Paris (FR),Bld peripherique Est,2026,2026年1月,25.2,31,PM10,1,*,Urban,Bld peripherique Est,Traffic
+France,Paris (FR),Auto A1 -Saint-Denis,2026,2026年1月,32.0,31,PM10,1,*,Urban,Auto A1 -Saint-Denis,Traffic

@@ -1,0 +1,270 @@
+city,pollutant,station,year,annual_mean,months,level,class,above_current_eu_limit
+Amsterdam,NO2,Amsterdam-Einsteinweg,2024,29.79166666666666,12,station,> EU 2030,False
+Amsterdam,NO2,Amsterdam-Einsteinweg,2025,28.441666666666666,12,station,> EU 2030,False
+Amsterdam,NO2,Amsterdam-Einsteinweg,2026,24.21,10,station,> EU 2030,False
+Amsterdam,NO2,Amsterdam-Haarlemmerweg,2024,25.075,12,station,> EU 2030,False
+Amsterdam,NO2,Amsterdam-Haarlemmerweg,2025,22.691666666666663,12,station,> EU 2030,False
+Amsterdam,NO2,Amsterdam-Haarlemmerweg,2026,21.39,10,station,> EU 2030,False
+Amsterdam,NO2,Amsterdam-Jan van Galenstraat,2024,24.308333333333337,12,station,> EU 2030,False
+Amsterdam,NO2,Amsterdam-Jan van Galenstraat,2025,22.741666666666664,12,station,> EU 2030,False
+Amsterdam,NO2,Amsterdam-Jan van Galenstraat,2026,20.3,10,station,> EU 2030,False
+Amsterdam,NO2,Amsterdam-Kantershof (Zuid Oost),2024,13.133333333333335,12,station,WHO 2021 – EU 2030,False
+Amsterdam,NO2,Amsterdam-Kantershof (Zuid Oost),2025,13.610000000000003,10,station,WHO 2021 – EU 2030,False
+Amsterdam,NO2,Amsterdam-Kantershof (Zuid Oost),2026,10.84,10,station,WHO 2021 – EU 2030,False
+Amsterdam,NO2,Amsterdam-Nieuwendammerdijk,2024,14.65,12,station,WHO 2021 – EU 2030,False
+Amsterdam,NO2,Amsterdam-Nieuwendammerdijk,2025,14.133333333333333,12,station,WHO 2021 – EU 2030,False
+Amsterdam,NO2,Amsterdam-Nieuwendammerdijk,2026,12.5,10,station,WHO 2021 – EU 2030,False
+Amsterdam,NO2,Amsterdam-Oude Schans,2024,18.216666666666665,12,station,WHO 2021 – EU 2030,False
+Amsterdam,NO2,Amsterdam-Oude Schans,2025,17.65833333333333,12,station,WHO 2021 – EU 2030,False
+Amsterdam,NO2,Amsterdam-Oude Schans,2026,14.65,10,station,WHO 2021 – EU 2030,False
+Amsterdam,NO2,Amsterdam-Sportpark Ookmeer (Osdorp),2024,14.366666666666667,12,station,WHO 2021 – EU 2030,False
+Amsterdam,NO2,Amsterdam-Sportpark Ookmeer (Osdorp),2025,14.708333333333336,12,station,WHO 2021 – EU 2030,False
+Amsterdam,NO2,Amsterdam-Sportpark Ookmeer (Osdorp),2026,11.959999999999999,10,station,WHO 2021 – EU 2030,False
+Amsterdam,NO2,Amsterdam-Stadhouderskade,2024,21.40833333333333,12,station,> EU 2030,False
+Amsterdam,NO2,Amsterdam-Stadhouderskade,2025,19.975,12,station,WHO 2021 – EU 2030,False
+Amsterdam,NO2,Amsterdam-Stadhouderskade,2026,17.7,10,station,WHO 2021 – EU 2030,False
+Amsterdam,NO2,Amsterdam-Van Diemenstraat,2024,21.675,12,station,> EU 2030,False
+Amsterdam,NO2,Amsterdam-Van Diemenstraat,2025,21.974999999999998,12,station,> EU 2030,False
+Amsterdam,NO2,Amsterdam-Van Diemenstraat,2026,18.860000000000003,10,station,WHO 2021 – EU 2030,False
+Amsterdam,NO2,Amsterdam-Vondelpark,2024,15.266666666666667,12,station,WHO 2021 – EU 2030,False
+Amsterdam,NO2,Amsterdam-Vondelpark,2025,15.275,12,station,WHO 2021 – EU 2030,False
+Amsterdam,NO2,Amsterdam-Vondelpark,2026,12.180000000000001,10,station,WHO 2021 – EU 2030,False
+Amsterdam,PM10,Amsterdam-Einsteinweg,2024,17.208333333333332,12,station,WHO 2021 – EU 2030,False
+Amsterdam,PM10,Amsterdam-Einsteinweg,2025,20.316666666666666,12,station,> EU 2030,False
+Amsterdam,PM10,Amsterdam-Einsteinweg,2026,19.509999999999998,10,station,WHO 2021 – EU 2030,False
+Amsterdam,PM10,Amsterdam-Jan van Galenstraat,2024,15.191666666666668,12,station,WHO 2021 – EU 2030,False
+Amsterdam,PM10,Amsterdam-Jan van Galenstraat,2025,17.866666666666667,12,station,WHO 2021 – EU 2030,False
+Amsterdam,PM10,Amsterdam-Jan van Galenstraat,2026,17.82,10,station,WHO 2021 – EU 2030,False
+Amsterdam,PM10,Amsterdam-Stadhouderskade,2024,13.549999999999999,12,station,≤ WHO 2021,False
+Amsterdam,PM10,Amsterdam-Stadhouderskade,2025,15.974999999999996,12,station,WHO 2021 – EU 2030,False
+Amsterdam,PM10,Amsterdam-Stadhouderskade,2026,15.890000000000004,10,station,WHO 2021 – EU 2030,False
+Amsterdam,PM10,Amsterdam-Van Diemenstraat,2024,15.608333333333336,12,station,WHO 2021 – EU 2030,False
+Amsterdam,PM10,Amsterdam-Van Diemenstraat,2025,16.858333333333334,12,station,WHO 2021 – EU 2030,False
+Amsterdam,PM10,Amsterdam-Van Diemenstraat,2026,18.130000000000003,10,station,WHO 2021 – EU 2030,False
+Amsterdam,PM10,Amsterdam-Vondelpark,2024,15.783333333333333,12,station,WHO 2021 – EU 2030,False
+Amsterdam,PM10,Amsterdam-Vondelpark,2025,17.716666666666665,12,station,WHO 2021 – EU 2030,False
+Amsterdam,PM10,Amsterdam-Vondelpark,2026,15.0,10,station,≤ WHO 2021,False
+Amsterdam,PM10,Amsterdam-Westerpark,2024,15.158333333333337,12,station,WHO 2021 – EU 2030,False
+Amsterdam,PM10,Amsterdam-Westerpark,2025,16.563636363636366,11,station,WHO 2021 – EU 2030,False
+Amsterdam,PM10,Amsterdam-Westerpark,2026,15.13,10,station,WHO 2021 – EU 2030,False
+Amsterdam,PM2.5,Amsterdam-Einsteinweg,2024,8.750000000000002,12,station,WHO 2021 – EU 2030,False
+Amsterdam,PM2.5,Amsterdam-Einsteinweg,2025,11.016666666666667,12,station,> EU 2030,False
+Amsterdam,PM2.5,Amsterdam-Einsteinweg,2026,12.620000000000001,10,station,> EU 2030,False
+Amsterdam,PM2.5,Amsterdam-Stadhouderskade,2024,10.041666666666666,12,station,> EU 2030,False
+Amsterdam,PM2.5,Amsterdam-Stadhouderskade,2025,9.333333333333334,12,station,WHO 2021 – EU 2030,False
+Amsterdam,PM2.5,Amsterdam-Stadhouderskade,2026,8.959999999999999,10,station,WHO 2021 – EU 2030,False
+Amsterdam,PM2.5,Amsterdam-Van Diemenstraat,2024,8.458333333333332,12,station,WHO 2021 – EU 2030,False
+Amsterdam,PM2.5,Amsterdam-Van Diemenstraat,2025,9.675,12,station,WHO 2021 – EU 2030,False
+Amsterdam,PM2.5,Amsterdam-Van Diemenstraat,2026,9.48,10,station,WHO 2021 – EU 2030,False
+Amsterdam,PM2.5,Amsterdam-Vondelpark,2024,8.616666666666665,12,station,WHO 2021 – EU 2030,False
+Amsterdam,PM2.5,Amsterdam-Vondelpark,2025,9.674999999999999,12,station,WHO 2021 – EU 2030,False
+Amsterdam,PM2.5,Amsterdam-Vondelpark,2026,8.26,10,station,WHO 2021 – EU 2030,False
+Amsterdam,PM2.5,Amsterdam-Westerpark,2024,8.6,12,station,WHO 2021 – EU 2030,False
+Amsterdam,PM2.5,Amsterdam-Westerpark,2025,10.063636363636364,11,station,> EU 2030,False
+Amsterdam,PM2.5,Amsterdam-Westerpark,2026,8.5,10,station,WHO 2021 – EU 2030,False
+Berlin,NO2,Berlin (city average),2024,17.78333333333333,12,city_average,WHO 2021 – EU 2030,False
+Berlin,NO2,Berlin (city average),2025,19.041666666666668,12,city_average,WHO 2021 – EU 2030,False
+Berlin,NO2,Berlin (city average),2026,17.89,10,city_average,WHO 2021 – EU 2030,False
+Berlin,PM10,Berlin (city average),2024,18.741666666666664,12,city_average,WHO 2021 – EU 2030,False
+Berlin,PM10,Berlin (city average),2025,18.308333333333334,12,city_average,WHO 2021 – EU 2030,False
+Berlin,PM10,Berlin (city average),2026,20.4,10,city_average,> EU 2030,False
+Berlin,PM2.5,Berlin Buch,2026,9.444444444444445,9,station,WHO 2021 – EU 2030,False
+Berlin,PM2.5,Berlin Frankfurter Allee,2024,12.649999999999999,12,station,> EU 2030,False
+Berlin,PM2.5,Berlin Frankfurter Allee,2025,12.525,12,station,> EU 2030,False
+Berlin,PM2.5,Berlin Frankfurter Allee,2026,15.711111111111116,9,station,> EU 2030,False
+Berlin,PM2.5,Berlin Karl-Marx-Straße II,2024,12.633333333333333,12,station,> EU 2030,False
+Berlin,PM2.5,Berlin Karl-Marx-Straße II,2025,11.866666666666667,12,station,> EU 2030,False
+Berlin,PM2.5,Berlin Karl-Marx-Straße II,2026,14.155555555555555,9,station,> EU 2030,False
+Berlin,PM2.5,Berlin Leipziger Straße (MC),2024,12.174999999999999,12,station,> EU 2030,False
+Berlin,PM2.5,Berlin Leipziger Straße (MC),2025,11.274999999999999,12,station,> EU 2030,False
+Berlin,PM2.5,Berlin Leipziger Straße (MC),2026,13.97777777777778,9,station,> EU 2030,False
+Berlin,PM2.5,Berlin Mariendorfer Damm 148,2024,13.35,12,station,> EU 2030,False
+Berlin,PM2.5,Berlin Mariendorfer Damm 148,2025,12.4,12,station,> EU 2030,False
+Berlin,PM2.5,Berlin Mariendorfer Damm 148,2026,14.755555555555553,9,station,> EU 2030,False
+Berlin,PM2.5,Berlin Mitte,2024,10.766666666666666,12,station,> EU 2030,False
+Berlin,PM2.5,Berlin Mitte,2025,11.166666666666666,12,station,> EU 2030,False
+Berlin,PM2.5,Berlin Mitte,2026,11.544444444444444,9,station,> EU 2030,False
+Berlin,PM2.5,Berlin Neukölln,2024,11.25,12,station,> EU 2030,False
+Berlin,PM2.5,Berlin Neukölln,2025,11.525,12,station,> EU 2030,False
+Berlin,PM2.5,Berlin Neukölln,2026,12.28888888888889,9,station,> EU 2030,False
+Berlin,PM2.5,Berlin Schildhornstraße,2024,11.041666666666666,12,station,> EU 2030,False
+Berlin,PM2.5,Berlin Schildhornstraße,2025,10.458333333333334,12,station,> EU 2030,False
+Berlin,PM2.5,Berlin Schildhornstraße,2026,11.855555555555556,9,station,> EU 2030,False
+Berlin,PM2.5,Berlin Silbersteinstraße 5,2024,12.825000000000001,12,station,> EU 2030,False
+Berlin,PM2.5,Berlin Silbersteinstraße 5,2025,12.241666666666669,12,station,> EU 2030,False
+Berlin,PM2.5,Berlin Silbersteinstraße 5,2026,14.533333333333335,9,station,> EU 2030,False
+Berlin,PM2.5,Berlin Wedding,2024,10.416666666666666,12,station,> EU 2030,False
+Berlin,PM2.5,Berlin Wedding,2025,10.391666666666667,12,station,> EU 2030,False
+Berlin,PM2.5,Berlin Wedding,2026,11.033333333333335,9,station,> EU 2030,False
+Paris,NO2,ARGENTEUIL,2025,19.71666666666667,12,station,WHO 2021 – EU 2030,False
+Paris,NO2,ARGENTEUIL,2026,18.68,10,station,WHO 2021 – EU 2030,False
+Paris,NO2,AUBERVILLIERS,2024,22.933333333333337,12,station,> EU 2030,False
+Paris,NO2,AUBERVILLIERS,2025,23.366666666666664,12,station,> EU 2030,False
+Paris,NO2,AUBERVILLIERS,2026,21.189999999999998,10,station,> EU 2030,False
+Paris,NO2,Auto A1 -Saint-Denis,2024,43.75000000000001,12,station,> EU 2030,True
+Paris,NO2,Auto A1 -Saint-Denis,2025,48.71666666666667,12,station,> EU 2030,True
+Paris,NO2,Auto A1 -Saint-Denis,2026,53.98888888888889,9,station,> EU 2030,True
+Paris,NO2,Av Champs Elysees,2024,23.724999999999998,12,station,> EU 2030,False
+Paris,NO2,Av Champs Elysees,2025,23.375,12,station,> EU 2030,False
+Paris,NO2,Av Champs Elysees,2026,20.96,10,station,> EU 2030,False
+Paris,NO2,BOBIGNY,2024,18.974999999999998,12,station,WHO 2021 – EU 2030,False
+Paris,NO2,BOBIGNY,2025,20.808333333333334,12,station,> EU 2030,False
+Paris,NO2,BOBIGNY,2026,19.81,10,station,WHO 2021 – EU 2030,False
+Paris,NO2,Bld peripherique Est,2024,42.25833333333333,12,station,> EU 2030,True
+Paris,NO2,Bld peripherique Est,2025,39.96666666666666,12,station,> EU 2030,False
+Paris,NO2,Bld peripherique Est,2026,38.86,10,station,> EU 2030,False
+Paris,NO2,Boulevard Haussmann,2024,27.8,11,station,> EU 2030,False
+Paris,NO2,Boulevard Haussmann,2025,27.708333333333332,12,station,> EU 2030,False
+Paris,NO2,Boulevard Haussmann,2026,25.47,10,station,> EU 2030,False
+Paris,NO2,CHAMPIGNY-SUR-MARNE,2024,17.325000000000003,12,station,WHO 2021 – EU 2030,False
+Paris,NO2,CHAMPIGNY-SUR-MARNE,2025,17.224999999999998,12,station,WHO 2021 – EU 2030,False
+Paris,NO2,CHAMPIGNY-SUR-MARNE,2026,17.07,10,station,WHO 2021 – EU 2030,False
+Paris,NO2,EVRY,2024,16.299999999999997,12,station,WHO 2021 – EU 2030,False
+Paris,NO2,EVRY,2025,16.89166666666667,12,station,WHO 2021 – EU 2030,False
+Paris,NO2,EVRY,2026,14.110000000000003,10,station,WHO 2021 – EU 2030,False
+Paris,NO2,GENNEVILLIERS,2024,18.954545454545453,11,station,WHO 2021 – EU 2030,False
+Paris,NO2,GENNEVILLIERS,2025,19.14,10,station,WHO 2021 – EU 2030,False
+Paris,NO2,GENNEVILLIERS,2026,19.729999999999997,10,station,WHO 2021 – EU 2030,False
+Paris,NO2,GONESSE,2024,14.641666666666666,12,station,WHO 2021 – EU 2030,False
+Paris,NO2,GONESSE,2025,17.150000000000002,12,station,WHO 2021 – EU 2030,False
+Paris,NO2,GONESSE,2026,16.509999999999998,10,station,WHO 2021 – EU 2030,False
+Paris,NO2,LA DEFENSE,2024,18.066666666666666,12,station,WHO 2021 – EU 2030,False
+Paris,NO2,LA DEFENSE,2025,19.841666666666665,12,station,WHO 2021 – EU 2030,False
+Paris,NO2,LA DEFENSE,2026,17.109999999999996,10,station,WHO 2021 – EU 2030,False
+Paris,NO2,LOGNES,2024,16.058333333333334,12,station,WHO 2021 – EU 2030,False
+Paris,NO2,LOGNES,2025,16.225,12,station,WHO 2021 – EU 2030,False
+Paris,NO2,LOGNES,2026,15.379999999999999,10,station,WHO 2021 – EU 2030,False
+Paris,NO2,MONTGERON,2024,14.124999999999998,12,station,WHO 2021 – EU 2030,False
+Paris,NO2,MONTGERON,2025,15.116666666666667,12,station,WHO 2021 – EU 2030,False
+Paris,NO2,MONTGERON,2026,14.180000000000001,10,station,WHO 2021 – EU 2030,False
+Paris,NO2,NEUILLY-SUR-SEINE,2024,19.2,12,station,WHO 2021 – EU 2030,False
+Paris,NO2,NEUILLY-SUR-SEINE,2025,21.60833333333333,12,station,> EU 2030,False
+Paris,NO2,NEUILLY-SUR-SEINE,2026,19.53,10,station,WHO 2021 – EU 2030,False
+Paris,NO2,PARIS 12eme,2024,21.016666666666666,12,station,> EU 2030,False
+Paris,NO2,PARIS 12eme,2025,20.533333333333335,12,station,> EU 2030,False
+Paris,NO2,PARIS 12eme,2026,19.275,8,station,WHO 2021 – EU 2030,False
+Paris,NO2,PARIS 13eme,2024,18.639999999999997,10,station,WHO 2021 – EU 2030,False
+Paris,NO2,PARIS 13eme,2025,17.308333333333334,12,station,WHO 2021 – EU 2030,False
+Paris,NO2,PARIS 13eme,2026,15.822222222222223,9,station,WHO 2021 – EU 2030,False
+Paris,NO2,PARIS 18eme,2024,20.8,12,station,> EU 2030,False
+Paris,NO2,PARIS 18eme,2025,21.641666666666666,12,station,> EU 2030,False
+Paris,NO2,PARIS 18eme,2026,20.009999999999998,10,station,> EU 2030,False
+Paris,NO2,PARIS 1er Les Halles,2024,18.78,10,station,WHO 2021 – EU 2030,False
+Paris,NO2,PARIS 1er Les Halles,2025,18.23333333333333,12,station,WHO 2021 – EU 2030,False
+Paris,NO2,PARIS 1er Les Halles,2026,16.94,10,station,WHO 2021 – EU 2030,False
+Paris,NO2,PARIS 7eme,2024,20.508333333333333,12,station,> EU 2030,False
+Paris,NO2,PARIS 7eme,2025,21.191666666666666,12,station,> EU 2030,False
+Paris,NO2,PARIS 7eme,2026,20.22,10,station,> EU 2030,False
+Paris,NO2,PARIS Stade Lenglen,2025,16.272727272727273,11,station,WHO 2021 – EU 2030,False
+Paris,NO2,PARIS Stade Lenglen,2026,17.5125,8,station,WHO 2021 – EU 2030,False
+Paris,NO2,Place Victor Basch,2025,29.816666666666666,12,station,> EU 2030,False
+Paris,NO2,Place Victor Basch,2026,29.6,10,station,> EU 2030,False
+Paris,NO2,Place de l'Opéra,2024,29.58333333333334,12,station,> EU 2030,False
+Paris,NO2,Place de l'Opéra,2025,28.55454545454546,11,station,> EU 2030,False
+Paris,NO2,Place de l'Opéra,2026,26.889999999999997,10,station,> EU 2030,False
+Paris,NO2,Quai des Celestins,2024,28.511111111111113,9,station,> EU 2030,False
+Paris,NO2,Quai des Celestins,2025,29.691666666666663,12,station,> EU 2030,False
+Paris,NO2,Quai des Celestins,2026,28.275,8,station,> EU 2030,False
+Paris,NO2,RN2-PANTIN,2024,33.916666666666664,12,station,> EU 2030,False
+Paris,NO2,RN2-PANTIN,2025,32.333333333333336,9,station,> EU 2030,False
+Paris,NO2,RN20 - MONTLHERY,2024,40.74999999999999,12,station,> EU 2030,True
+Paris,NO2,RN20 - MONTLHERY,2025,41.849999999999994,12,station,> EU 2030,True
+Paris,NO2,RN20 - MONTLHERY,2026,39.75,8,station,> EU 2030,False
+Paris,NO2,Rue Bonaparte,2024,25.008333333333336,12,station,> EU 2030,False
+Paris,NO2,Rue Bonaparte,2025,25.08181818181818,11,station,> EU 2030,False
+Paris,NO2,Rue Bonaparte,2026,22.7,10,station,> EU 2030,False
+Paris,NO2,SAINT-DENIS,2024,21.008333333333336,12,station,> EU 2030,False
+Paris,NO2,SAINT-DENIS,2025,22.275000000000002,12,station,> EU 2030,False
+Paris,NO2,SAINT-DENIS,2026,20.380000000000003,10,station,> EU 2030,False
+Paris,NO2,TREMBLAY-EN-FRANCE,2024,18.49090909090909,11,station,WHO 2021 – EU 2030,False
+Paris,NO2,TREMBLAY-EN-FRANCE,2025,18.224999999999998,12,station,WHO 2021 – EU 2030,False
+Paris,NO2,TREMBLAY-EN-FRANCE,2026,17.77,10,station,WHO 2021 – EU 2030,False
+Paris,NO2,VERSAILLES,2024,12.375,12,station,WHO 2021 – EU 2030,False
+Paris,NO2,VERSAILLES,2025,14.225,12,station,WHO 2021 – EU 2030,False
+Paris,NO2,VERSAILLES,2026,12.8,9,station,WHO 2021 – EU 2030,False
+Paris,NO2,VILLEMOMBLE,2024,17.327272727272728,11,station,WHO 2021 – EU 2030,False
+Paris,NO2,VILLEMOMBLE,2025,18.88333333333333,12,station,WHO 2021 – EU 2030,False
+Paris,NO2,VILLEMOMBLE,2026,18.08,10,station,WHO 2021 – EU 2030,False
+Paris,NO2,VITRY-SUR-SEINE,2024,18.025000000000002,12,station,WHO 2021 – EU 2030,False
+Paris,NO2,VITRY-SUR-SEINE,2025,19.066666666666666,12,station,WHO 2021 – EU 2030,False
+Paris,NO2,VITRY-SUR-SEINE,2026,18.21,10,station,WHO 2021 – EU 2030,False
+Paris,PM10,Auto A1 -Saint-Denis,2024,25.891666666666666,12,station,> EU 2030,False
+Paris,PM10,Auto A1 -Saint-Denis,2025,29.700000000000003,12,station,> EU 2030,False
+Paris,PM10,Auto A1 -Saint-Denis,2026,32.56,10,station,> EU 2030,False
+Paris,PM10,BOBIGNY,2024,12.708333333333334,12,station,≤ WHO 2021,False
+Paris,PM10,BOBIGNY,2025,15.866666666666665,12,station,WHO 2021 – EU 2030,False
+Paris,PM10,BOBIGNY,2026,16.99,10,station,WHO 2021 – EU 2030,False
+Paris,PM10,Bld peripherique Est,2024,20.61666666666667,12,station,> EU 2030,False
+Paris,PM10,Bld peripherique Est,2025,25.183333333333334,12,station,> EU 2030,False
+Paris,PM10,Bld peripherique Est,2026,27.43,10,station,> EU 2030,False
+Paris,PM10,Boulevard Haussmann,2024,20.15833333333333,12,station,> EU 2030,False
+Paris,PM10,Boulevard Haussmann,2025,22.483333333333334,12,station,> EU 2030,False
+Paris,PM10,Boulevard Haussmann,2026,21.240000000000002,10,station,> EU 2030,False
+Paris,PM10,CERGY-PONTOISE,2024,11.191666666666668,12,station,≤ WHO 2021,False
+Paris,PM10,CERGY-PONTOISE,2025,15.424999999999999,12,station,WHO 2021 – EU 2030,False
+Paris,PM10,CERGY-PONTOISE,2026,15.02,10,station,WHO 2021 – EU 2030,False
+Paris,PM10,GENNEVILLIERS,2024,14.291666666666664,12,station,≤ WHO 2021,False
+Paris,PM10,GENNEVILLIERS,2025,16.454545454545453,11,station,WHO 2021 – EU 2030,False
+Paris,PM10,GENNEVILLIERS,2026,17.300000000000004,10,station,WHO 2021 – EU 2030,False
+Paris,PM10,LOGNES,2024,13.158333333333333,12,station,≤ WHO 2021,False
+Paris,PM10,LOGNES,2025,15.399999999999999,12,station,WHO 2021 – EU 2030,False
+Paris,PM10,LOGNES,2026,13.910000000000002,10,station,≤ WHO 2021,False
+Paris,PM10,NOGENT-SUR-MARNE,2024,14.383333333333335,12,station,≤ WHO 2021,False
+Paris,PM10,NOGENT-SUR-MARNE,2025,15.325000000000001,12,station,WHO 2021 – EU 2030,False
+Paris,PM10,NOGENT-SUR-MARNE,2026,16.9,10,station,WHO 2021 – EU 2030,False
+Paris,PM10,PARIS 18eme,2024,15.083333333333334,12,station,WHO 2021 – EU 2030,False
+Paris,PM10,PARIS 18eme,2025,17.291666666666668,12,station,WHO 2021 – EU 2030,False
+Paris,PM10,PARIS 18eme,2026,18.300000000000004,10,station,WHO 2021 – EU 2030,False
+Paris,PM10,PARIS 1er Les Halles,2024,15.591666666666667,12,station,WHO 2021 – EU 2030,False
+Paris,PM10,PARIS 1er Les Halles,2025,18.12222222222222,9,station,WHO 2021 – EU 2030,False
+Paris,PM10,PARIS Stade Lenglen,2025,14.858333333333334,12,station,≤ WHO 2021,False
+Paris,PM10,PARIS Stade Lenglen,2026,14.89,10,station,≤ WHO 2021,False
+Paris,PM10,Place Victor Basch,2025,22.866666666666664,12,station,> EU 2030,False
+Paris,PM10,Place Victor Basch,2026,23.500000000000004,10,station,> EU 2030,False
+Paris,PM10,Place de l'Opéra,2024,19.408333333333335,12,station,WHO 2021 – EU 2030,False
+Paris,PM10,Place de l'Opéra,2025,20.491666666666667,12,station,> EU 2030,False
+Paris,PM10,Place de l'Opéra,2026,22.82,10,station,> EU 2030,False
+Paris,PM10,RN2-PANTIN,2024,22.424999999999997,12,station,> EU 2030,False
+Paris,PM10,RN2-PANTIN,2025,24.869999999999997,10,station,> EU 2030,False
+Paris,PM10,TREMBLAY-EN-FRANCE,2024,13.85,12,station,≤ WHO 2021,False
+Paris,PM10,TREMBLAY-EN-FRANCE,2025,13.95833333333333,12,station,≤ WHO 2021,False
+Paris,PM10,TREMBLAY-EN-FRANCE,2026,16.299999999999997,10,station,WHO 2021 – EU 2030,False
+Paris,PM10,VITRY-SUR-SEINE,2024,13.125,12,station,≤ WHO 2021,False
+Paris,PM10,VITRY-SUR-SEINE,2025,15.674999999999999,12,station,WHO 2021 – EU 2030,False
+Paris,PM10,VITRY-SUR-SEINE,2026,16.049999999999997,10,station,WHO 2021 – EU 2030,False
+Paris,PM2.5,Auto A1 -Saint-Denis,2024,13.708333333333334,12,station,> EU 2030,False
+Paris,PM2.5,Auto A1 -Saint-Denis,2025,13.075000000000001,12,station,> EU 2030,False
+Paris,PM2.5,Auto A1 -Saint-Denis,2026,12.29,10,station,> EU 2030,False
+Paris,PM2.5,Av Champs Elysees,2024,9.116666666666665,12,station,WHO 2021 – EU 2030,False
+Paris,PM2.5,Av Champs Elysees,2025,11.583333333333334,12,station,> EU 2030,False
+Paris,PM2.5,Av Champs Elysees,2026,10.28,10,station,> EU 2030,False
+Paris,PM2.5,BOBIGNY,2024,7.800000000000001,12,station,WHO 2021 – EU 2030,False
+Paris,PM2.5,BOBIGNY,2025,10.025,12,station,> EU 2030,False
+Paris,PM2.5,BOBIGNY,2026,9.09,10,station,WHO 2021 – EU 2030,False
+Paris,PM2.5,Bld peripherique Est,2024,10.458333333333334,12,station,> EU 2030,False
+Paris,PM2.5,Bld peripherique Est,2025,11.399999999999999,12,station,> EU 2030,False
+Paris,PM2.5,Bld peripherique Est,2026,10.36,10,station,> EU 2030,False
+Paris,PM2.5,Boulevard Haussmann,2024,7.8999999999999995,12,station,WHO 2021 – EU 2030,False
+Paris,PM2.5,Boulevard Haussmann,2025,9.558333333333332,12,station,WHO 2021 – EU 2030,False
+Paris,PM2.5,Boulevard Haussmann,2026,8.45,10,station,WHO 2021 – EU 2030,False
+Paris,PM2.5,GENNEVILLIERS,2024,9.233333333333333,12,station,WHO 2021 – EU 2030,False
+Paris,PM2.5,GENNEVILLIERS,2025,10.427272727272726,11,station,> EU 2030,False
+Paris,PM2.5,GENNEVILLIERS,2026,9.110000000000003,10,station,WHO 2021 – EU 2030,False
+Paris,PM2.5,GONESSE,2024,7.763636363636363,11,station,WHO 2021 – EU 2030,False
+Paris,PM2.5,GONESSE,2025,9.85,12,station,WHO 2021 – EU 2030,False
+Paris,PM2.5,GONESSE,2026,8.169999999999998,10,station,WHO 2021 – EU 2030,False
+Paris,PM2.5,LA DEFENSE,2024,8.183333333333332,12,station,WHO 2021 – EU 2030,False
+Paris,PM2.5,LA DEFENSE,2025,11.625,12,station,> EU 2030,False
+Paris,PM2.5,LA DEFENSE,2026,8.47,10,station,WHO 2021 – EU 2030,False
+Paris,PM2.5,PARIS 18eme,2024,7.3999999999999995,12,station,WHO 2021 – EU 2030,False
+Paris,PM2.5,PARIS 18eme,2025,9.791666666666666,12,station,WHO 2021 – EU 2030,False
+Paris,PM2.5,PARIS 18eme,2026,8.55,10,station,WHO 2021 – EU 2030,False
+Paris,PM2.5,PARIS 1er Les Halles,2024,9.691666666666665,12,station,WHO 2021 – EU 2030,False
+Paris,PM2.5,PARIS 1er Les Halles,2025,11.433333333333332,12,station,> EU 2030,False
+Paris,PM2.5,PARIS 1er Les Halles,2026,10.650000000000002,10,station,> EU 2030,False
+Paris,PM2.5,RN20 - MONTLHERY,2024,11.766666666666667,12,station,> EU 2030,False
+Paris,PM2.5,RN20 - MONTLHERY,2025,14.333333333333334,12,station,> EU 2030,False
+Paris,PM2.5,RN20 - MONTLHERY,2026,13.5125,8,station,> EU 2030,False
+Paris,PM2.5,VITRY-SUR-SEINE,2024,8.541666666666668,12,station,WHO 2021 – EU 2030,False
+Paris,PM2.5,VITRY-SUR-SEINE,2025,10.258333333333335,12,station,> EU 2030,False
+Paris,PM2.5,VITRY-SUR-SEINE,2026,8.74,10,station,WHO 2021 – EU 2030,False
